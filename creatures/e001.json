@@ -1,0 +1,62 @@
+{
+  "id": "e001",
+  "course": "flat-beach",
+  "title": "Tidepool Inchworm",
+  "parent_id": null,
+  "description": "Equal-length legs swing half a cycle apart. Alternating strokes carry the long spine over the level sand.",
+  "body": {
+    "root": {
+      "x": -130,
+      "y": 147,
+      "angle_mrad": 0,
+      "length": 260,
+      "radius": 14,
+      "density": 74
+    },
+    "limbs": [
+      {
+        "parent": 0,
+        "attach": 0,
+        "length": 141,
+        "radius": 13,
+        "density": 141,
+        "rest_angle_mrad": -2137,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 2554
+      },
+      {
+        "parent": 0,
+        "attach": 1000,
+        "length": 141,
+        "radius": 13,
+        "density": 141,
+        "rest_angle_mrad": -1005,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 1106
+      }
+    ]
+  },
+  "controller": {
+    "base_freq_mhz": 2429,
+    "joints": [
+      {
+        "amp_mrad": 1386,
+        "phase_mrad": -601,
+        "offset_mrad": -1378,
+        "harm2_amp_mrad": 425,
+        "harm2_phase_mrad": 3371,
+        "ground_gain": 294
+      },
+      {
+        "amp_mrad": 899,
+        "phase_mrad": 2541,
+        "offset_mrad": -1332,
+        "harm2_amp_mrad": 212,
+        "harm2_phase_mrad": -148,
+        "ground_gain": 244
+      }
+    ]
+  }
+}

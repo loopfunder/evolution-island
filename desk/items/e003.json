@@ -1,0 +1,45 @@
+{
+  "item_id": "e003",
+  "title": "Stone Steps · Expedition",
+  "brief": "Build a showcase creature for bevelled shelves rising 80 mm at a time and take it 7.00 m. Get the rear feet onto the shelf after the leading foot climbs. 5–7 segments, 4 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 7.00 m in 15 s on Stone Steps with 8 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Run node tools/desk-check/local.mjs creatures/e003.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e003.json within 16384 bytes. 5–7 segments, 4 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 7.00 m in 15 s on Stone Steps with 8 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e003.json",
+  "depends_on": [],
+  "points": 6,
+  "spec": {
+    "tier": "showcase",
+    "course": "stone-steps",
+    "ticks": 900,
+    "target_mm": 7000,
+    "min_segments": 5,
+    "max_limbs": 7,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 24000,
+    "max_power": 30,
+    "min_active": 4,
+    "min_swing_mrad": 400,
+    "min_harmonics": 3,
+    "min_feet": 3,
+    "max_feet": null,
+    "min_advances": 8,
+    "ceiling": 0,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a showcase creature for bevelled shelves rising 80 mm at a time and take it 7.00 m. Get the rear feet onto the shelf after the leading foot climbs.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+    },
+    "preview": "thumbs/slot-e003.svg",
+    "needs": [
+      "5–7 segments, 4 active hinges swinging 400 mrad and 3 secondary rhythms.",
+      "Reach 7.00 m in 15 s on Stone Steps with 8 advancing half-seconds.",
+      "Use 3 ground-contact limbs within 30 W."
+    ]
+  }
+}

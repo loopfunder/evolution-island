@@ -1,0 +1,45 @@
+{
+  "item_id": "e023",
+  "title": "Summit Gauntlet · Traverse",
+  "brief": "Build a standard creature for a rising sequence of ledges, hollows and ramps and take it 13.00 m. Keep a regular stride as the pitch changes along the route. 4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.00 m in 20 s on Summit Gauntlet with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e023.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e023.json within 16384 bytes. 4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.00 m in 20 s on Summit Gauntlet with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e023.json",
+  "depends_on": [],
+  "points": 3,
+  "spec": {
+    "tier": "standard",
+    "course": "summit-gauntlet",
+    "ticks": 1200,
+    "target_mm": 13000,
+    "min_segments": 4,
+    "max_limbs": 8,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 21000,
+    "max_power": 36,
+    "min_active": 3,
+    "min_swing_mrad": 300,
+    "min_harmonics": 2,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 6,
+    "ceiling": 0,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a standard creature for a rising sequence of ledges, hollows and ramps and take it 13.00 m. Keep a regular stride as the pitch changes along the route.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 28,
+      "model": "standard",
+      "why": "Balance at least three active joints and repeat the course while trimming power."
+    },
+    "preview": "thumbs/slot-e023.svg",
+    "needs": [
+      "4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+      "Reach 13.00 m in 20 s on Summit Gauntlet with 6 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 36 W."
+    ]
+  }
+}

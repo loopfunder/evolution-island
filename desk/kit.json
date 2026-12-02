@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "catalog": "creatures",
+  "index": "creatures/index.json",
+  "checker": "creature.mjs",
+  "stage": "creature",
+  "registry": "build-creatures-index.mjs",
+  "seedIds": [
+    "e001",
+    "e002",
+    "e003"
+  ],
+  "specs": true,
+  "pages": [
+    "index.html",
+    "src",
+    "creatures",
+    "courses",
+    "thumbs",
+    "LICENSE",
+    "LICENSE-CREATURES",
+    "NOTICE"
+  ]
+}

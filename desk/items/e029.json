@@ -1,0 +1,46 @@
+{
+  "item_id": "e029",
+  "title": "Tidal Gaps · Expedition",
+  "brief": "Build a showcase creature for channels interrupting the tidal flats and take it 14.50 m. Leave enough reach for the leading foot to find the next bank. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 14.50 m in 20 s on Tidal Gaps with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 14250 mm. Run node tools/desk-check/local.mjs creatures/e029.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e029.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 14.50 m in 20 s on Tidal Gaps with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 14250 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e029.json",
+  "depends_on": [],
+  "points": 6,
+  "spec": {
+    "tier": "showcase",
+    "course": "tidal-gaps",
+    "ticks": 1200,
+    "target_mm": 14500,
+    "min_segments": 4,
+    "max_limbs": 6,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 24000,
+    "max_power": 30,
+    "min_active": 3,
+    "min_swing_mrad": 400,
+    "min_harmonics": 3,
+    "min_feet": 3,
+    "max_feet": null,
+    "min_advances": 20,
+    "ceiling": 0,
+    "min_tail_x": 14250
+  },
+  "detail": {
+    "summary": "Build a showcase creature for channels interrupting the tidal flats and take it 14.50 m. Leave enough reach for the leading foot to find the next bank.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+    },
+    "preview": "thumbs/slot-e029.svg",
+    "needs": [
+      "4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+      "Reach 14.50 m in 20 s on Tidal Gaps with 20 advancing half-seconds.",
+      "Use 3 ground-contact limbs within 30 W.",
+      "Carry the back edge beyond 14250 mm."
+    ]
+  }
+}

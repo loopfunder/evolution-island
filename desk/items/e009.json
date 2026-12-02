@@ -1,0 +1,46 @@
+{
+  "item_id": "e009",
+  "title": "Low Cavern · Survey",
+  "brief": "Build a starter creature for a low roof above a rippled floor and take it 7.00 m. Fold the recovery stroke underneath the spine to conserve headroom. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 15 s on Low Cavern with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Fit beneath a 280 mm ceiling. Run node tools/desk-check/local.mjs creatures/e009.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e009.json within 16384 bytes. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 15 s on Low Cavern with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Fit beneath a 280 mm ceiling. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e009.json",
+  "depends_on": [],
+  "points": 1,
+  "spec": {
+    "tier": "starter",
+    "course": "low-cavern",
+    "ticks": 900,
+    "target_mm": 7000,
+    "min_segments": 3,
+    "max_limbs": 6,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 18000,
+    "max_power": 45,
+    "min_active": 2,
+    "min_swing_mrad": 200,
+    "min_harmonics": 1,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 4,
+    "ceiling": 280,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a starter creature for a low roof above a rippled floor and take it 7.00 m. Fold the recovery stroke underneath the spine to conserve headroom.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Tune two staggered strokes with a small local parameter sweep."
+    },
+    "preview": "thumbs/slot-e009.svg",
+    "needs": [
+      "3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+      "Reach 7.00 m in 15 s on Low Cavern with 4 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 45 W.",
+      "Fit beneath a 280 mm ceiling."
+    ]
+  }
+}

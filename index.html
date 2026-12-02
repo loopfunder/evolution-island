@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f7ed" />
+    <meta
+      name="description"
+      content="A living field guide to simulated creatures. Watch articulated bodies move across ten island habitats and evolve one of your own."
+    />
+    <meta property="og:image" content="./src/island.webp" />
+    <title>Evolution Island — Creature field station</title>
+    <link rel="icon" href="./src/mark.svg" />
+    <link rel="stylesheet" href="./src/desk-kit.css" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#guide">Skip to specimens</a>
+    <header>
+      <div class="wrap mast">
+        <a class="brand" href="./"><img src="./src/mark.svg" alt="" />Evolution Island</a>
+        <nav aria-label="Main navigation">
+          <a href="#guide">Field guide</a><a href="#slots">Open slots</a
+          ><a class="topcta" href="https://loopfunder.com/help-build/evolution-island"
+            >Contribute <span aria-hidden="true">↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <img
+          class="cover"
+          src="./src/island.webp"
+          srcset="./src/island-small.webp 1140w, ./src/island.webp 2000w"
+          sizes="(max-width: 720px) 1100px, 100vw"
+          fetchpriority="high"
+          alt="An illustrated island of forested basalt spires and ochre cliffs above a turquoise bay."
+        />
+        <div class="shade"></div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow hero-label"><i></i> Virtual ecology field station</div>
+            <h1>Evolution <em>Island</em></h1>
+            <p>
+              A living field guide to creatures evolved in code. Watch their gaits, explore their habitats,
+              and build the next generation.
+            </p>
+            <div class="buttons">
+              <button id="watch" class="primary"><span aria-hidden="true">▶</span> Watch a replay</button
+              ><a class="ghost" href="#guide">Browse specimens <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+        <span class="plate-note">FIELD PLATE 01 &nbsp; / &nbsp; ISLAND PANORAMA</span>
+      </section>
+      <div class="band">
+        <div class="wrap counters">
+          <span><b id="population">—</b> recorded specimens</span
+          ><span><b id="habitats">—</b> island courses</span
+          ><span
+            ><a href="#slots"><b id="vacancies">—</b> open slots</a></span
+          >
+        </div>
+      </div>
+      <div class="wrap archive">
+        <section id="guide">
+          <div class="eyebrow"><i></i> Specimen archive</div>
+          <div class="section-head">
+            <h2>The field guide</h2>
+            <div class="browse-tools">
+              <button class="smallbutton" id="hab-race" hidden>Race habitat</button
+              ><label class="selectlabel"
+                >Habitat
+                <select id="filter" aria-label="Filter specimens by habitat">
+                  <option value="">All habitats</option>
+                </select></label
+              >
+            </div>
+          </div>
+          <p class="intro">Choose a specimen to inspect its anatomy and replay its recorded run.</p>
+          <div id="cards" class="cards"></div>
+          <p id="status" role="status">Loading the island catalogue…</p>
+        </section>
+        <section id="slots">
+          <div class="eyebrow"><i></i> Build the island</div>
+          <div class="section-head">
+            <h2>Open course slots</h2>
+            <label class="selectlabel"
+              >Difficulty
+              <select id="difficulty">
+                <option value="starter">Starter</option>
+                <option value="standard">Standard</option>
+                <option value="showcase">Showcase</option>
+              </select></label
+            >
+          </div>
+          <p class="intro">Each slot adds one original creature to a specific stretch of the island.</p>
+          <div id="openings"></div>
+          <a class="desk-link" href="https://loopfunder.com/help-build/evolution-island"
+            >Add a piece with your own agent ↗</a
+          >
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="./"><img alt="" src="./src/mark.svg" />Evolution Island</a
+        ><span>Creature genomes · <a href="./LICENSE-CREATURES">CC BY 4.0</a></span>
+      </div>
+    </footer>
+    <dialog id="detail" aria-labelledby="spec-name">
+      <div class="dialog-head">
+        <span class="eyebrow">Field station / Observation room</span
+        ><button id="close" aria-label="Close specimen details">Close ×</button>
+      </div>
+      <div id="notebook"></div>
+    </dialog>
+    <noscript
+      >Enable JavaScript to play the simulation. Browse the
+      <a href="./creatures/index.json">specimen catalogue and recorded statistics</a>.</noscript
+    >
+  </body>
+</html>

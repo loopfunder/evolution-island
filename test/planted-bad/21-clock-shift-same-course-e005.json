@@ -1,0 +1,81 @@
+{
+  "id": "e005",
+  "course": "rolling-dunes",
+  "title": "Clock Shifted Dune Clone",
+  "parent_id": null,
+  "description": "A backwards-pointing spar balances two long feet. The tail takes a turn on the sand as the body pitches over the dune crests.",
+  "body": {
+    "root": {
+      "x": -124,
+      "y": 191,
+      "angle_mrad": 0,
+      "length": 259,
+      "radius": 8,
+      "density": 50
+    },
+    "limbs": [
+      {
+        "parent": 0,
+        "attach": 11,
+        "length": 184,
+        "radius": 8,
+        "density": 50,
+        "rest_angle_mrad": 2843,
+        "min_angle_mrad": 2050,
+        "max_angle_mrad": 3100,
+        "max_torque": 774
+      },
+      {
+        "parent": 0,
+        "attach": 256,
+        "length": 161,
+        "radius": 15,
+        "density": 73,
+        "rest_angle_mrad": -1903,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 1690
+      },
+      {
+        "parent": 0,
+        "attach": 937,
+        "length": 184,
+        "radius": 8,
+        "density": 50,
+        "rest_angle_mrad": -678,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 1208
+      }
+    ]
+  },
+  "controller": {
+    "base_freq_mhz": 1849,
+    "joints": [
+      {
+        "amp_mrad": 1600,
+        "phase_mrad": 610,
+        "offset_mrad": 2523,
+        "harm2_amp_mrad": 188,
+        "harm2_phase_mrad": -5175,
+        "ground_gain": -147
+      },
+      {
+        "amp_mrad": 1509,
+        "phase_mrad": 2152,
+        "offset_mrad": -1643,
+        "harm2_amp_mrad": 505,
+        "harm2_phase_mrad": -1773,
+        "ground_gain": -29
+      },
+      {
+        "amp_mrad": 741,
+        "phase_mrad": 5335,
+        "offset_mrad": -1689,
+        "harm2_amp_mrad": 513,
+        "harm2_phase_mrad": 3976,
+        "ground_gain": -206
+      }
+    ]
+  }
+}

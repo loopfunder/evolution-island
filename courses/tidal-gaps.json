@@ -1,0 +1,23 @@
+{
+  "name": "tidal-gaps",
+  "spacing": 55,
+  "heights": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "rise": 0,
+  "ceiling": 0,
+  "gravity": 9.81,
+  "friction": 0.85
+}

@@ -1,0 +1,46 @@
+{
+  "item_id": "e012",
+  "title": "Broken Causeway · Survey",
+  "brief": "Build a starter creature for raised slabs separated by missing spans and take it 7.00 m. Keep the rear of the body clear of the last broken edge. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 18 s on Broken Causeway with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Carry the back edge beyond 6750 mm. Run node tools/desk-check/local.mjs creatures/e012.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e012.json within 16384 bytes. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 18 s on Broken Causeway with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Carry the back edge beyond 6750 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e012.json",
+  "depends_on": [],
+  "points": 1,
+  "spec": {
+    "tier": "starter",
+    "course": "broken-causeway",
+    "ticks": 1080,
+    "target_mm": 7000,
+    "min_segments": 3,
+    "max_limbs": 8,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 18000,
+    "max_power": 45,
+    "min_active": 2,
+    "min_swing_mrad": 200,
+    "min_harmonics": 1,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 4,
+    "ceiling": 0,
+    "min_tail_x": 6750
+  },
+  "detail": {
+    "summary": "Build a starter creature for raised slabs separated by missing spans and take it 7.00 m. Keep the rear of the body clear of the last broken edge.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Tune two staggered strokes with a small local parameter sweep."
+    },
+    "preview": "thumbs/slot-e012.svg",
+    "needs": [
+      "3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+      "Reach 7.00 m in 18 s on Broken Causeway with 4 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 45 W.",
+      "Carry the back edge beyond 6750 mm."
+    ]
+  }
+}

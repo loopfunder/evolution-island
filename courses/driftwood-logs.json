@@ -1,0 +1,19 @@
+{
+  "name": "driftwood-logs",
+  "spacing": 55,
+  "heights": [
+    0,
+    0,
+    0,
+    4,
+    20,
+    25,
+    6,
+    0,
+    0
+  ],
+  "rise": 0,
+  "ceiling": 0,
+  "gravity": 9.81,
+  "friction": 0.85
+}

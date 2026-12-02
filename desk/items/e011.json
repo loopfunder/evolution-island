@@ -1,0 +1,45 @@
+{
+  "item_id": "e011",
+  "title": "Crater Basins · Survey",
+  "brief": "Build a starter creature for a chain of shallow concave hollows and take it 6.50 m. Carry momentum through each hollow and up its opposite lip. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Crater Basins with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e011.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e011.json within 16384 bytes. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Crater Basins with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e011.json",
+  "depends_on": [],
+  "points": 1,
+  "spec": {
+    "tier": "starter",
+    "course": "crater-basins",
+    "ticks": 900,
+    "target_mm": 6500,
+    "min_segments": 3,
+    "max_limbs": 7,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 18000,
+    "max_power": 45,
+    "min_active": 2,
+    "min_swing_mrad": 200,
+    "min_harmonics": 1,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 4,
+    "ceiling": 0,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a starter creature for a chain of shallow concave hollows and take it 6.50 m. Carry momentum through each hollow and up its opposite lip.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Tune two staggered strokes with a small local parameter sweep."
+    },
+    "preview": "thumbs/slot-e011.svg",
+    "needs": [
+      "3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+      "Reach 6.50 m in 15 s on Crater Basins with 4 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 45 W."
+    ]
+  }
+}

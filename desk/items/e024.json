@@ -1,0 +1,46 @@
+{
+  "item_id": "e024",
+  "title": "Flat Beach · Biped",
+  "brief": "Build a showcase creature for a level strand of packed sand and take it 16.00 m. Use the even footing to turn a repeated stroke into a long glide. 3–4 segments, 2 active hinges swinging 400 mrad and 2 secondary rhythms. Reach 16.00 m in 20 s on Flat Beach with 22 advancing half-seconds. Use 2 ground-contact limbs within 30 W. Exactly two limbs may make ground contact. Run node tools/desk-check/local.mjs creatures/e024.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e024.json within 16384 bytes. 3–4 segments, 2 active hinges swinging 400 mrad and 2 secondary rhythms. Reach 16.00 m in 20 s on Flat Beach with 22 advancing half-seconds. Use 2 ground-contact limbs within 30 W. Exactly two limbs may make ground contact. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e024.json",
+  "depends_on": [],
+  "points": 6,
+  "spec": {
+    "tier": "showcase",
+    "course": "flat-beach",
+    "ticks": 1200,
+    "target_mm": 16000,
+    "min_segments": 3,
+    "max_limbs": 4,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 24000,
+    "max_power": 30,
+    "min_active": 2,
+    "min_swing_mrad": 400,
+    "min_harmonics": 2,
+    "min_feet": 2,
+    "max_feet": 2,
+    "min_advances": 22,
+    "ceiling": 0,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a showcase creature for a level strand of packed sand and take it 16.00 m. Use the even footing to turn a repeated stroke into a long glide.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+    },
+    "preview": "thumbs/slot-e024.svg",
+    "needs": [
+      "3–4 segments, 2 active hinges swinging 400 mrad and 2 secondary rhythms.",
+      "Reach 16.00 m in 20 s on Flat Beach with 22 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 30 W.",
+      "Exactly two limbs may make ground contact."
+    ]
+  }
+}

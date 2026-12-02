@@ -1,0 +1,45 @@
+{
+  "item_id": "e006",
+  "title": "Stone Steps · Survey",
+  "brief": "Build a starter creature for bevelled shelves rising 80 mm at a time and take it 6.00 m. Get the rear feet onto the shelf after the leading foot climbs. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.00 m in 15 s on Stone Steps with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e006.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e006.json within 16384 bytes. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.00 m in 15 s on Stone Steps with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e006.json",
+  "depends_on": [],
+  "points": 1,
+  "spec": {
+    "tier": "starter",
+    "course": "stone-steps",
+    "ticks": 900,
+    "target_mm": 6000,
+    "min_segments": 3,
+    "max_limbs": 7,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 18000,
+    "max_power": 45,
+    "min_active": 2,
+    "min_swing_mrad": 200,
+    "min_harmonics": 1,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 4,
+    "ceiling": 0,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a starter creature for bevelled shelves rising 80 mm at a time and take it 6.00 m. Get the rear feet onto the shelf after the leading foot climbs.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Tune two staggered strokes with a small local parameter sweep."
+    },
+    "preview": "thumbs/slot-e006.svg",
+    "needs": [
+      "3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+      "Reach 6.00 m in 15 s on Stone Steps with 4 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 45 W."
+    ]
+  }
+}

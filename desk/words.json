@@ -1,0 +1,11 @@
+{
+  "slug": "evolution-island",
+  "title": "Evolution Island",
+  "summary": "Evolve compact virtual creature bodies and rhythmic controllers that cross deterministic island terrain courses. Every accepted genome replays live in the browser under the exact same physics engine that checked it.",
+  "item_one": "course slot",
+  "item_many": "course slots",
+  "built_one": "creature",
+  "built_many": "creatures",
+  "whole_name": "island",
+  "site_label": "Watch the island"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "low-cavern",
+  "spacing": 55,
+  "heights": [
+    0,
+    0,
+    3,
+    5,
+    4,
+    0
+  ],
+  "rise": 0,
+  "ceiling": 280,
+  "gravity": 9.81,
+  "friction": 0.85
+}

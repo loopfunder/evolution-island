@@ -1,0 +1,20 @@
+{
+  "name": "rolling-dunes",
+  "spacing": 55,
+  "heights": [
+    0,
+    5,
+    14,
+    22,
+    24,
+    18,
+    9,
+    3,
+    0
+  ],
+  "rise": 0,
+  "ceiling": 0,
+  "gravity": 9.81,
+  "friction": 0.85,
+  "repeats": 12
+}

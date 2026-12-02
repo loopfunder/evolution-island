@@ -1,0 +1,19 @@
+{
+  "name": "steep-ridge",
+  "spacing": 55,
+  "heights": [
+    0,
+    5,
+    14,
+    25,
+    35,
+    39,
+    36,
+    33,
+    32
+  ],
+  "rise": 32,
+  "ceiling": 0,
+  "gravity": 9.81,
+  "friction": 0.85
+}

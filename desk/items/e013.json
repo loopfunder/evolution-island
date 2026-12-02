@@ -1,0 +1,45 @@
+{
+  "item_id": "e013",
+  "title": "Summit Gauntlet · Survey",
+  "brief": "Build a starter creature for a rising sequence of ledges, hollows and ramps and take it 8.00 m. Keep a regular stride as the pitch changes along the route. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.00 m in 20 s on Summit Gauntlet with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e013.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e013.json within 16384 bytes. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.00 m in 20 s on Summit Gauntlet with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e013.json",
+  "depends_on": [],
+  "points": 1,
+  "spec": {
+    "tier": "starter",
+    "course": "summit-gauntlet",
+    "ticks": 1200,
+    "target_mm": 8000,
+    "min_segments": 3,
+    "max_limbs": 8,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 18000,
+    "max_power": 45,
+    "min_active": 2,
+    "min_swing_mrad": 200,
+    "min_harmonics": 1,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 4,
+    "ceiling": 0,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a starter creature for a rising sequence of ledges, hollows and ramps and take it 8.00 m. Keep a regular stride as the pitch changes along the route.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Tune two staggered strokes with a small local parameter sweep."
+    },
+    "preview": "thumbs/slot-e013.svg",
+    "needs": [
+      "3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+      "Reach 8.00 m in 20 s on Summit Gauntlet with 4 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 45 W."
+    ]
+  }
+}

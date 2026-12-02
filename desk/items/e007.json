@@ -1,0 +1,45 @@
+{
+  "item_id": "e007",
+  "title": "Driftwood Logs · Survey",
+  "brief": "Build a starter creature for low ridges with a steep lee face and take it 6.50 m. Keep ground contact as the body tips over the crest. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Driftwood Logs with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e007.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e007.json within 16384 bytes. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Driftwood Logs with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e007.json",
+  "depends_on": [],
+  "points": 1,
+  "spec": {
+    "tier": "starter",
+    "course": "driftwood-logs",
+    "ticks": 900,
+    "target_mm": 6500,
+    "min_segments": 3,
+    "max_limbs": 7,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 18000,
+    "max_power": 45,
+    "min_active": 2,
+    "min_swing_mrad": 200,
+    "min_harmonics": 1,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 4,
+    "ceiling": 0,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a starter creature for low ridges with a steep lee face and take it 6.50 m. Keep ground contact as the body tips over the crest.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Tune two staggered strokes with a small local parameter sweep."
+    },
+    "preview": "thumbs/slot-e007.svg",
+    "needs": [
+      "3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+      "Reach 6.50 m in 15 s on Driftwood Logs with 4 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 45 W."
+    ]
+  }
+}

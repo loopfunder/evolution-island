@@ -1,0 +1,27 @@
+{
+  "name": "stone-steps",
+  "spacing": 55,
+  "heights": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20,
+    50,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+  ],
+  "rise": 80,
+  "ceiling": 0,
+  "gravity": 9.81,
+  "friction": 0.85,
+  "repeats": 6
+}

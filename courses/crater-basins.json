@@ -1,0 +1,19 @@
+{
+  "name": "crater-basins",
+  "spacing": 55,
+  "heights": [
+    0,
+    -3,
+    -14,
+    -30,
+    -34,
+    -26,
+    -12,
+    -2,
+    0
+  ],
+  "rise": 0,
+  "ceiling": 0,
+  "gravity": 9.81,
+  "friction": 0.85
+}

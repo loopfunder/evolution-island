@@ -1,0 +1,100 @@
+{
+  "id": "e006",
+  "course": "stone-steps",
+  "title": "Clock Shifted Quarry Clone",
+  "parent_id": null,
+  "description": "Four staggered feet share the climb. One inner hinge shifts its target by nearly half a radian on contact as the body moves up each 80 mm shelf.",
+  "body": {
+    "root": {
+      "x": -115,
+      "y": 162,
+      "angle_mrad": 31,
+      "length": 260,
+      "radius": 8,
+      "density": 50
+    },
+    "limbs": [
+      {
+        "parent": 0,
+        "attach": 0,
+        "length": 137,
+        "radius": 12,
+        "density": 110,
+        "rest_angle_mrad": -2060,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 1634
+      },
+      {
+        "parent": 0,
+        "attach": 976,
+        "length": 169,
+        "radius": 10,
+        "density": 72,
+        "rest_angle_mrad": -730,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 1606
+      },
+      {
+        "parent": 0,
+        "attach": 155,
+        "length": 125,
+        "radius": 8,
+        "density": 54,
+        "rest_angle_mrad": -1646,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 276
+      },
+      {
+        "parent": 0,
+        "attach": 854,
+        "length": 101,
+        "radius": 10,
+        "density": 50,
+        "rest_angle_mrad": -967,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 120
+      }
+    ]
+  },
+  "controller": {
+    "base_freq_mhz": 2362,
+    "joints": [
+      {
+        "amp_mrad": 1600,
+        "phase_mrad": 448,
+        "offset_mrad": -1365,
+        "harm2_amp_mrad": 150,
+        "harm2_phase_mrad": -219,
+        "ground_gain": 92
+      },
+      {
+        "amp_mrad": 1360,
+        "phase_mrad": 2596,
+        "offset_mrad": -775,
+        "harm2_amp_mrad": 224,
+        "harm2_phase_mrad": -4213,
+        "ground_gain": -60
+      },
+      {
+        "amp_mrad": 547,
+        "phase_mrad": 3828,
+        "offset_mrad": -1913,
+        "harm2_amp_mrad": 181,
+        "harm2_phase_mrad": 6,
+        "ground_gain": 499
+      },
+      {
+        "amp_mrad": 910,
+        "phase_mrad": -524,
+        "offset_mrad": -1017,
+        "harm2_amp_mrad": 80,
+        "harm2_phase_mrad": -1891,
+        "ground_gain": -218
+      }
+    ]
+  }
+}

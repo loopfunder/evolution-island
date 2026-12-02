@@ -1,0 +1,46 @@
+{
+  "item_id": "e019",
+  "title": "Low Cavern · Traverse",
+  "brief": "Build a standard creature for a low roof above a rippled floor and take it 11.50 m. Fold the recovery stroke underneath the spine to conserve headroom. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 11.50 m in 20 s on Low Cavern with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Fit beneath a 240 mm ceiling. Run node tools/desk-check/local.mjs creatures/e019.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e019.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 11.50 m in 20 s on Low Cavern with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Fit beneath a 240 mm ceiling. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e019.json",
+  "depends_on": [],
+  "points": 3,
+  "spec": {
+    "tier": "standard",
+    "course": "low-cavern",
+    "ticks": 1200,
+    "target_mm": 11500,
+    "min_segments": 4,
+    "max_limbs": 6,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 21000,
+    "max_power": 36,
+    "min_active": 3,
+    "min_swing_mrad": 300,
+    "min_harmonics": 2,
+    "min_feet": 2,
+    "max_feet": null,
+    "min_advances": 6,
+    "ceiling": 240,
+    "min_tail_x": null
+  },
+  "detail": {
+    "summary": "Build a standard creature for a low roof above a rippled floor and take it 11.50 m. Fold the recovery stroke underneath the spine to conserve headroom.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 28,
+      "model": "standard",
+      "why": "Balance at least three active joints and repeat the course while trimming power."
+    },
+    "preview": "thumbs/slot-e019.svg",
+    "needs": [
+      "4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+      "Reach 11.50 m in 20 s on Low Cavern with 6 advancing half-seconds.",
+      "Use 2 ground-contact limbs within 36 W.",
+      "Fit beneath a 240 mm ceiling."
+    ]
+  }
+}

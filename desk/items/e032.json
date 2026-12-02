@@ -1,0 +1,46 @@
+{
+  "item_id": "e032",
+  "title": "Broken Causeway · Expedition",
+  "brief": "Build a showcase creature for raised slabs separated by missing spans and take it 16.50 m. Keep the rear of the body clear of the last broken edge. 4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 16.50 m in 20 s on Broken Causeway with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 16250 mm. Run node tools/desk-check/local.mjs creatures/e032.json.",
+  "acceptance": "One original UTF-8 genome at creatures/e032.json within 16384 bytes. 4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 16.50 m in 20 s on Broken Causeway with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 16250 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+  "check_kind": "auto",
+  "slot_path": "creatures/e032.json",
+  "depends_on": [],
+  "points": 6,
+  "spec": {
+    "tier": "showcase",
+    "course": "broken-causeway",
+    "ticks": 1200,
+    "target_mm": 16500,
+    "min_segments": 4,
+    "max_limbs": 8,
+    "max_mass": 12,
+    "max_joint_torque": 6000,
+    "max_total_torque": 24000,
+    "max_power": 30,
+    "min_active": 3,
+    "min_swing_mrad": 400,
+    "min_harmonics": 3,
+    "min_feet": 3,
+    "max_feet": null,
+    "min_advances": 20,
+    "ceiling": 0,
+    "min_tail_x": 16250
+  },
+  "detail": {
+    "summary": "Build a showcase creature for raised slabs separated by missing spans and take it 16.50 m. Keep the rear of the body clear of the last broken edge.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 55,
+      "model": "heavy",
+      "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+    },
+    "preview": "thumbs/slot-e032.svg",
+    "needs": [
+      "4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+      "Reach 16.50 m in 20 s on Broken Causeway with 20 advancing half-seconds.",
+      "Use 3 ground-contact limbs within 30 W.",
+      "Carry the back edge beyond 16250 mm."
+    ]
+  }
+}

@@ -1,0 +1,2219 @@
+{
+  "version": 1,
+  "creatures": [
+    {
+      "genome": {
+        "id": "e001",
+        "course": "flat-beach",
+        "title": "Tidepool Inchworm",
+        "parent_id": null,
+        "description": "Equal-length legs swing half a cycle apart. Alternating strokes carry the long spine over the level sand.",
+        "body": {
+          "root": {
+            "x": -130,
+            "y": 147,
+            "angle_mrad": 0,
+            "length": 260,
+            "radius": 14,
+            "density": 74
+          },
+          "limbs": [
+            {
+              "parent": 0,
+              "attach": 0,
+              "length": 141,
+              "radius": 13,
+              "density": 141,
+              "rest_angle_mrad": -2137,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 2554
+            },
+            {
+              "parent": 0,
+              "attach": 1000,
+              "length": 141,
+              "radius": 13,
+              "density": 141,
+              "rest_angle_mrad": -1005,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 1106
+            }
+          ]
+        },
+        "controller": {
+          "base_freq_mhz": 2429,
+          "joints": [
+            {
+              "amp_mrad": 1386,
+              "phase_mrad": -601,
+              "offset_mrad": -1378,
+              "harm2_amp_mrad": 425,
+              "harm2_phase_mrad": 3371,
+              "ground_gain": 294
+            },
+            {
+              "amp_mrad": 899,
+              "phase_mrad": 2541,
+              "offset_mrad": -1332,
+              "harm2_amp_mrad": 212,
+              "harm2_phase_mrad": -148,
+              "ground_gain": 244
+            }
+          ]
+        }
+      },
+      "stats": {
+        "distance": 6718,
+        "tail": 6558,
+        "advances": 20,
+        "limbs": 3,
+        "energy": 214.448,
+        "mass": 1.768,
+        "feet": 2,
+        "peakPower": 45,
+        "course": "flat-beach"
+      },
+      "samples": [
+        [
+          150,
+          100
+        ],
+        [
+          550,
+          100
+        ],
+        [
+          900,
+          50
+        ],
+        [
+          1250,
+          100
+        ],
+        [
+          1650,
+          100
+        ],
+        [
+          2050,
+          100
+        ],
+        [
+          2450,
+          50
+        ],
+        [
+          2800,
+          100
+        ],
+        [
+          3200,
+          100
+        ],
+        [
+          3600,
+          100
+        ],
+        [
+          4000,
+          100
+        ],
+        [
+          4350,
+          50
+        ],
+        [
+          4700,
+          100
+        ],
+        [
+          5050,
+          100
+        ],
+        [
+          5450,
+          100
+        ],
+        [
+          5850,
+          100
+        ],
+        [
+          6200,
+          50
+        ],
+        [
+          6450,
+          50
+        ],
+        [
+          6600,
+          100
+        ],
+        [
+          6700,
+          100
+        ]
+      ],
+      "author": "Loopfunder",
+      "spec": {
+        "tier": "starter",
+        "course": "flat-beach",
+        "ticks": 600,
+        "target_mm": 6000,
+        "min_segments": 3,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "preview": "thumbs/e001.svg"
+    },
+    {
+      "genome": {
+        "id": "e002",
+        "course": "rolling-dunes",
+        "title": "Dune Hopper",
+        "parent_id": null,
+        "description": "A backwards-pointing spar balances two long feet. The tail takes a turn on the sand as the body pitches over the dune crests.",
+        "body": {
+          "root": {
+            "x": -124,
+            "y": 191,
+            "angle_mrad": 0,
+            "length": 259,
+            "radius": 8,
+            "density": 50
+          },
+          "limbs": [
+            {
+              "parent": 0,
+              "attach": 11,
+              "length": 184,
+              "radius": 8,
+              "density": 50,
+              "rest_angle_mrad": 2843,
+              "min_angle_mrad": 2050,
+              "max_angle_mrad": 3100,
+              "max_torque": 774
+            },
+            {
+              "parent": 0,
+              "attach": 256,
+              "length": 161,
+              "radius": 15,
+              "density": 73,
+              "rest_angle_mrad": -1903,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 1690
+            },
+            {
+              "parent": 0,
+              "attach": 937,
+              "length": 184,
+              "radius": 8,
+              "density": 50,
+              "rest_angle_mrad": -678,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 1208
+            }
+          ]
+        },
+        "controller": {
+          "base_freq_mhz": 1849,
+          "joints": [
+            {
+              "amp_mrad": 1600,
+              "phase_mrad": 410,
+              "offset_mrad": 2523,
+              "harm2_amp_mrad": 188,
+              "harm2_phase_mrad": -5575,
+              "ground_gain": -147
+            },
+            {
+              "amp_mrad": 1509,
+              "phase_mrad": 1952,
+              "offset_mrad": -1643,
+              "harm2_amp_mrad": 505,
+              "harm2_phase_mrad": -2173,
+              "ground_gain": -29
+            },
+            {
+              "amp_mrad": 741,
+              "phase_mrad": 5135,
+              "offset_mrad": -1689,
+              "harm2_amp_mrad": 513,
+              "harm2_phase_mrad": 3576,
+              "ground_gain": -206
+            }
+          ]
+        }
+      },
+      "stats": {
+        "distance": 9724,
+        "tail": 9411,
+        "advances": 24,
+        "limbs": 4,
+        "energy": 177.25,
+        "mass": 0.936,
+        "feet": 3,
+        "peakPower": 36,
+        "course": "rolling-dunes"
+      },
+      "samples": [
+        [
+          200,
+          150
+        ],
+        [
+          650,
+          150
+        ],
+        [
+          1000,
+          200
+        ],
+        [
+          1450,
+          150
+        ],
+        [
+          1800,
+          200
+        ],
+        [
+          2250,
+          200
+        ],
+        [
+          2650,
+          150
+        ],
+        [
+          3050,
+          150
+        ],
+        [
+          3450,
+          100
+        ],
+        [
+          3900,
+          100
+        ],
+        [
+          4300,
+          100
+        ],
+        [
+          4700,
+          50
+        ],
+        [
+          5150,
+          100
+        ],
+        [
+          5550,
+          100
+        ],
+        [
+          5950,
+          150
+        ],
+        [
+          6350,
+          150
+        ],
+        [
+          6750,
+          150
+        ],
+        [
+          7200,
+          200
+        ],
+        [
+          7600,
+          200
+        ],
+        [
+          8050,
+          200
+        ],
+        [
+          8450,
+          150
+        ],
+        [
+          8850,
+          100
+        ],
+        [
+          9300,
+          100
+        ],
+        [
+          9700,
+          100
+        ]
+      ],
+      "author": "Loopfunder",
+      "spec": {
+        "tier": "standard",
+        "course": "rolling-dunes",
+        "ticks": 720,
+        "target_mm": 8500,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "preview": "thumbs/e002.svg"
+    },
+    {
+      "genome": {
+        "id": "e003",
+        "course": "stone-steps",
+        "title": "Quarry Scrambler",
+        "parent_id": null,
+        "description": "Four staggered feet share the climb. One inner hinge shifts its target by nearly half a radian on contact as the body moves up each 80 mm shelf.",
+        "body": {
+          "root": {
+            "x": -115,
+            "y": 162,
+            "angle_mrad": 31,
+            "length": 260,
+            "radius": 8,
+            "density": 50
+          },
+          "limbs": [
+            {
+              "parent": 0,
+              "attach": 0,
+              "length": 137,
+              "radius": 12,
+              "density": 110,
+              "rest_angle_mrad": -2060,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 1634
+            },
+            {
+              "parent": 0,
+              "attach": 976,
+              "length": 169,
+              "radius": 10,
+              "density": 72,
+              "rest_angle_mrad": -730,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 1606
+            },
+            {
+              "parent": 0,
+              "attach": 155,
+              "length": 125,
+              "radius": 8,
+              "density": 54,
+              "rest_angle_mrad": -1646,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 276
+            },
+            {
+              "parent": 0,
+              "attach": 854,
+              "length": 101,
+              "radius": 10,
+              "density": 50,
+              "rest_angle_mrad": -967,
+              "min_angle_mrad": -3100,
+              "max_angle_mrad": -160,
+              "max_torque": 120
+            }
+          ]
+        },
+        "controller": {
+          "base_freq_mhz": 2362,
+          "joints": [
+            {
+              "amp_mrad": 1600,
+              "phase_mrad": 268,
+              "offset_mrad": -1365,
+              "harm2_amp_mrad": 150,
+              "harm2_phase_mrad": -579,
+              "ground_gain": 92
+            },
+            {
+              "amp_mrad": 1360,
+              "phase_mrad": 2416,
+              "offset_mrad": -775,
+              "harm2_amp_mrad": 224,
+              "harm2_phase_mrad": -4573,
+              "ground_gain": -60
+            },
+            {
+              "amp_mrad": 547,
+              "phase_mrad": 3648,
+              "offset_mrad": -1913,
+              "harm2_amp_mrad": 181,
+              "harm2_phase_mrad": -354,
+              "ground_gain": 499
+            },
+            {
+              "amp_mrad": 910,
+              "phase_mrad": -704,
+              "offset_mrad": -1017,
+              "harm2_amp_mrad": 80,
+              "harm2_phase_mrad": -2251,
+              "ground_gain": -218
+            }
+          ]
+        }
+      },
+      "stats": {
+        "distance": 7176,
+        "tail": 6966,
+        "advances": 30,
+        "limbs": 5,
+        "energy": 220.343,
+        "mass": 1.131,
+        "feet": 4,
+        "peakPower": 30,
+        "course": "stone-steps"
+      },
+      "samples": [
+        [
+          250,
+          100
+        ],
+        [
+          500,
+          150
+        ],
+        [
+          850,
+          150
+        ],
+        [
+          1150,
+          200
+        ],
+        [
+          1400,
+          300
+        ],
+        [
+          1700,
+          250
+        ],
+        [
+          2050,
+          250
+        ],
+        [
+          2100,
+          300
+        ],
+        [
+          2200,
+          300
+        ],
+        [
+          2550,
+          350
+        ],
+        [
+          2800,
+          350
+        ],
+        [
+          2950,
+          350
+        ],
+        [
+          3100,
+          450
+        ],
+        [
+          3150,
+          400
+        ],
+        [
+          3350,
+          450
+        ],
+        [
+          3650,
+          450
+        ],
+        [
+          3800,
+          450
+        ],
+        [
+          3900,
+          550
+        ],
+        [
+          3950,
+          500
+        ],
+        [
+          4000,
+          500
+        ],
+        [
+          4300,
+          500
+        ],
+        [
+          4600,
+          550
+        ],
+        [
+          4750,
+          600
+        ],
+        [
+          5000,
+          550
+        ],
+        [
+          5350,
+          550
+        ],
+        [
+          5700,
+          600
+        ],
+        [
+          6100,
+          600
+        ],
+        [
+          6450,
+          600
+        ],
+        [
+          6800,
+          550
+        ],
+        [
+          7200,
+          550
+        ]
+      ],
+      "author": "Loopfunder",
+      "spec": {
+        "tier": "showcase",
+        "course": "stone-steps",
+        "ticks": 900,
+        "target_mm": 7000,
+        "min_segments": 5,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 4,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 8,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "preview": "thumbs/e003.svg"
+    }
+  ],
+  "slots": [
+    {
+      "item_id": "e004",
+      "title": "Flat Beach · Survey",
+      "brief": "Build a starter creature for a level strand of packed sand and take it 8.00 m. Use the even footing to turn a repeated stroke into a long glide. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.00 m in 10 s on Flat Beach with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e004.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e004.json within 16384 bytes. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.00 m in 10 s on Flat Beach with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e004.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "flat-beach",
+        "ticks": 600,
+        "target_mm": 8000,
+        "min_segments": 3,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for a level strand of packed sand and take it 8.00 m. Use the even footing to turn a repeated stroke into a long glide.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e004.svg",
+        "needs": [
+          "3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 8.00 m in 10 s on Flat Beach with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e005",
+      "title": "Rolling Dunes · Survey",
+      "brief": "Build a starter creature for rounded ridges of loose sand and take it 8.50 m. Time the recovery stroke for the far side of each dune. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.50 m in 12 s on Rolling Dunes with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e005.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e005.json within 16384 bytes. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.50 m in 12 s on Rolling Dunes with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e005.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "rolling-dunes",
+        "ticks": 720,
+        "target_mm": 8500,
+        "min_segments": 3,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for rounded ridges of loose sand and take it 8.50 m. Time the recovery stroke for the far side of each dune.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e005.svg",
+        "needs": [
+          "3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 8.50 m in 12 s on Rolling Dunes with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e006",
+      "title": "Stone Steps · Survey",
+      "brief": "Build a starter creature for bevelled shelves rising 80 mm at a time and take it 6.00 m. Get the rear feet onto the shelf after the leading foot climbs. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.00 m in 15 s on Stone Steps with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e006.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e006.json within 16384 bytes. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.00 m in 15 s on Stone Steps with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e006.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "stone-steps",
+        "ticks": 900,
+        "target_mm": 6000,
+        "min_segments": 3,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for bevelled shelves rising 80 mm at a time and take it 6.00 m. Get the rear feet onto the shelf after the leading foot climbs.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e006.svg",
+        "needs": [
+          "3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 6.00 m in 15 s on Stone Steps with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e007",
+      "title": "Driftwood Logs · Survey",
+      "brief": "Build a starter creature for low ridges with a steep lee face and take it 6.50 m. Keep ground contact as the body tips over the crest. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Driftwood Logs with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e007.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e007.json within 16384 bytes. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Driftwood Logs with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e007.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "driftwood-logs",
+        "ticks": 900,
+        "target_mm": 6500,
+        "min_segments": 3,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for low ridges with a steep lee face and take it 6.50 m. Keep ground contact as the body tips over the crest.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e007.svg",
+        "needs": [
+          "3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 6.50 m in 15 s on Driftwood Logs with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e008",
+      "title": "Tidal Gaps · Survey",
+      "brief": "Build a starter creature for channels interrupting the tidal flats and take it 6.00 m. Leave enough reach for the leading foot to find the next bank. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.00 m in 15 s on Tidal Gaps with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Carry the back edge beyond 5750 mm. Run node tools/desk-check/local.mjs creatures/e008.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e008.json within 16384 bytes. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.00 m in 15 s on Tidal Gaps with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Carry the back edge beyond 5750 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e008.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "tidal-gaps",
+        "ticks": 900,
+        "target_mm": 6000,
+        "min_segments": 3,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": 5750
+      },
+      "detail": {
+        "summary": "Build a starter creature for channels interrupting the tidal flats and take it 6.00 m. Leave enough reach for the leading foot to find the next bank.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e008.svg",
+        "needs": [
+          "3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 6.00 m in 15 s on Tidal Gaps with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W.",
+          "Carry the back edge beyond 5750 mm."
+        ]
+      }
+    },
+    {
+      "item_id": "e009",
+      "title": "Low Cavern · Survey",
+      "brief": "Build a starter creature for a low roof above a rippled floor and take it 7.00 m. Fold the recovery stroke underneath the spine to conserve headroom. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 15 s on Low Cavern with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Fit beneath a 280 mm ceiling. Run node tools/desk-check/local.mjs creatures/e009.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e009.json within 16384 bytes. 3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 15 s on Low Cavern with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Fit beneath a 280 mm ceiling. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e009.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "low-cavern",
+        "ticks": 900,
+        "target_mm": 7000,
+        "min_segments": 3,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 280,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for a low roof above a rippled floor and take it 7.00 m. Fold the recovery stroke underneath the spine to conserve headroom.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e009.svg",
+        "needs": [
+          "3–6 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 7.00 m in 15 s on Low Cavern with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W.",
+          "Fit beneath a 280 mm ceiling."
+        ]
+      }
+    },
+    {
+      "item_id": "e010",
+      "title": "Steep Ridge · Survey",
+      "brief": "Build a starter creature for an ascending sequence of ridgelines and take it 5.50 m. Share the load between the front and rear feet on the ascent. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 5.50 m in 15 s on Steep Ridge with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e010.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e010.json within 16384 bytes. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 5.50 m in 15 s on Steep Ridge with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e010.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "steep-ridge",
+        "ticks": 900,
+        "target_mm": 5500,
+        "min_segments": 3,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for an ascending sequence of ridgelines and take it 5.50 m. Share the load between the front and rear feet on the ascent.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e010.svg",
+        "needs": [
+          "3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 5.50 m in 15 s on Steep Ridge with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e011",
+      "title": "Crater Basins · Survey",
+      "brief": "Build a starter creature for a chain of shallow concave hollows and take it 6.50 m. Carry momentum through each hollow and up its opposite lip. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Crater Basins with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e011.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e011.json within 16384 bytes. 3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 6.50 m in 15 s on Crater Basins with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e011.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "crater-basins",
+        "ticks": 900,
+        "target_mm": 6500,
+        "min_segments": 3,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for a chain of shallow concave hollows and take it 6.50 m. Carry momentum through each hollow and up its opposite lip.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e011.svg",
+        "needs": [
+          "3–7 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 6.50 m in 15 s on Crater Basins with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e012",
+      "title": "Broken Causeway · Survey",
+      "brief": "Build a starter creature for raised slabs separated by missing spans and take it 7.00 m. Keep the rear of the body clear of the last broken edge. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 18 s on Broken Causeway with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Carry the back edge beyond 6750 mm. Run node tools/desk-check/local.mjs creatures/e012.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e012.json within 16384 bytes. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 7.00 m in 18 s on Broken Causeway with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Carry the back edge beyond 6750 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e012.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "broken-causeway",
+        "ticks": 1080,
+        "target_mm": 7000,
+        "min_segments": 3,
+        "max_limbs": 8,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": 6750
+      },
+      "detail": {
+        "summary": "Build a starter creature for raised slabs separated by missing spans and take it 7.00 m. Keep the rear of the body clear of the last broken edge.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e012.svg",
+        "needs": [
+          "3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 7.00 m in 18 s on Broken Causeway with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W.",
+          "Carry the back edge beyond 6750 mm."
+        ]
+      }
+    },
+    {
+      "item_id": "e013",
+      "title": "Summit Gauntlet · Survey",
+      "brief": "Build a starter creature for a rising sequence of ledges, hollows and ramps and take it 8.00 m. Keep a regular stride as the pitch changes along the route. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.00 m in 20 s on Summit Gauntlet with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Run node tools/desk-check/local.mjs creatures/e013.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e013.json within 16384 bytes. 3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm. Reach 8.00 m in 20 s on Summit Gauntlet with 4 advancing half-seconds. Use 2 ground-contact limbs within 45 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e013.json",
+      "depends_on": [],
+      "points": 1,
+      "spec": {
+        "tier": "starter",
+        "course": "summit-gauntlet",
+        "ticks": 1200,
+        "target_mm": 8000,
+        "min_segments": 3,
+        "max_limbs": 8,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 18000,
+        "max_power": 45,
+        "min_active": 2,
+        "min_swing_mrad": 200,
+        "min_harmonics": 1,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 4,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a starter creature for a rising sequence of ledges, hollows and ramps and take it 8.00 m. Keep a regular stride as the pitch changes along the route.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tune two staggered strokes with a small local parameter sweep."
+        },
+        "preview": "thumbs/slot-e013.svg",
+        "needs": [
+          "3–8 segments, 2 active hinges swinging 200 mrad and 1 secondary rhythm.",
+          "Reach 8.00 m in 20 s on Summit Gauntlet with 4 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 45 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e014",
+      "title": "Flat Beach · Traverse",
+      "brief": "Build a standard creature for a level strand of packed sand and take it 13.50 m. Use the even footing to turn a repeated stroke into a long glide. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.50 m in 20 s on Flat Beach with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e014.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e014.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.50 m in 20 s on Flat Beach with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e014.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "flat-beach",
+        "ticks": 1200,
+        "target_mm": 13500,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for a level strand of packed sand and take it 13.50 m. Use the even footing to turn a repeated stroke into a long glide.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e014.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 13.50 m in 20 s on Flat Beach with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e015",
+      "title": "Rolling Dunes · Traverse",
+      "brief": "Build a standard creature for rounded ridges of loose sand and take it 13.00 m. Time the recovery stroke for the far side of each dune. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.00 m in 20 s on Rolling Dunes with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e015.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e015.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.00 m in 20 s on Rolling Dunes with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e015.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "rolling-dunes",
+        "ticks": 1200,
+        "target_mm": 13000,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for rounded ridges of loose sand and take it 13.00 m. Time the recovery stroke for the far side of each dune.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e015.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 13.00 m in 20 s on Rolling Dunes with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e016",
+      "title": "Stone Steps · Traverse",
+      "brief": "Build a standard creature for bevelled shelves rising 80 mm at a time and take it 10.00 m. Get the rear feet onto the shelf after the leading foot climbs. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.00 m in 20 s on Stone Steps with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e016.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e016.json within 16384 bytes. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.00 m in 20 s on Stone Steps with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e016.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "stone-steps",
+        "ticks": 1200,
+        "target_mm": 10000,
+        "min_segments": 4,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for bevelled shelves rising 80 mm at a time and take it 10.00 m. Get the rear feet onto the shelf after the leading foot climbs.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e016.svg",
+        "needs": [
+          "4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 10.00 m in 20 s on Stone Steps with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e017",
+      "title": "Driftwood Logs · Traverse",
+      "brief": "Build a standard creature for low ridges with a steep lee face and take it 10.50 m. Keep ground contact as the body tips over the crest. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.50 m in 20 s on Driftwood Logs with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e017.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e017.json within 16384 bytes. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.50 m in 20 s on Driftwood Logs with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e017.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "driftwood-logs",
+        "ticks": 1200,
+        "target_mm": 10500,
+        "min_segments": 4,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for low ridges with a steep lee face and take it 10.50 m. Keep ground contact as the body tips over the crest.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e017.svg",
+        "needs": [
+          "4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 10.50 m in 20 s on Driftwood Logs with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e018",
+      "title": "Tidal Gaps · Traverse",
+      "brief": "Build a standard creature for channels interrupting the tidal flats and take it 10.00 m. Leave enough reach for the leading foot to find the next bank. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.00 m in 20 s on Tidal Gaps with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Carry the back edge beyond 9750 mm. Run node tools/desk-check/local.mjs creatures/e018.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e018.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.00 m in 20 s on Tidal Gaps with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Carry the back edge beyond 9750 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e018.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "tidal-gaps",
+        "ticks": 1200,
+        "target_mm": 10000,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": 9750
+      },
+      "detail": {
+        "summary": "Build a standard creature for channels interrupting the tidal flats and take it 10.00 m. Leave enough reach for the leading foot to find the next bank.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e018.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 10.00 m in 20 s on Tidal Gaps with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W.",
+          "Carry the back edge beyond 9750 mm."
+        ]
+      }
+    },
+    {
+      "item_id": "e019",
+      "title": "Low Cavern · Traverse",
+      "brief": "Build a standard creature for a low roof above a rippled floor and take it 11.50 m. Fold the recovery stroke underneath the spine to conserve headroom. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 11.50 m in 20 s on Low Cavern with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Fit beneath a 240 mm ceiling. Run node tools/desk-check/local.mjs creatures/e019.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e019.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 11.50 m in 20 s on Low Cavern with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Fit beneath a 240 mm ceiling. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e019.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "low-cavern",
+        "ticks": 1200,
+        "target_mm": 11500,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 240,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for a low roof above a rippled floor and take it 11.50 m. Fold the recovery stroke underneath the spine to conserve headroom.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e019.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 11.50 m in 20 s on Low Cavern with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W.",
+          "Fit beneath a 240 mm ceiling."
+        ]
+      }
+    },
+    {
+      "item_id": "e020",
+      "title": "Steep Ridge · Traverse",
+      "brief": "Build a standard creature for an ascending sequence of ridgelines and take it 9.00 m. Share the load between the front and rear feet on the ascent. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 9.00 m in 20 s on Steep Ridge with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e020.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e020.json within 16384 bytes. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 9.00 m in 20 s on Steep Ridge with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e020.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "steep-ridge",
+        "ticks": 1200,
+        "target_mm": 9000,
+        "min_segments": 4,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for an ascending sequence of ridgelines and take it 9.00 m. Share the load between the front and rear feet on the ascent.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e020.svg",
+        "needs": [
+          "4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 9.00 m in 20 s on Steep Ridge with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e021",
+      "title": "Crater Basins · Traverse",
+      "brief": "Build a standard creature for a chain of shallow concave hollows and take it 10.50 m. Carry momentum through each hollow and up its opposite lip. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.50 m in 20 s on Crater Basins with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e021.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e021.json within 16384 bytes. 4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 10.50 m in 20 s on Crater Basins with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e021.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "crater-basins",
+        "ticks": 1200,
+        "target_mm": 10500,
+        "min_segments": 4,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for a chain of shallow concave hollows and take it 10.50 m. Carry momentum through each hollow and up its opposite lip.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e021.svg",
+        "needs": [
+          "4–7 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 10.50 m in 20 s on Crater Basins with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e022",
+      "title": "Broken Causeway · Traverse",
+      "brief": "Build a standard creature for raised slabs separated by missing spans and take it 11.50 m. Keep the rear of the body clear of the last broken edge. 4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 11.50 m in 20 s on Broken Causeway with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Carry the back edge beyond 11250 mm. Run node tools/desk-check/local.mjs creatures/e022.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e022.json within 16384 bytes. 4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 11.50 m in 20 s on Broken Causeway with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Carry the back edge beyond 11250 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e022.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "broken-causeway",
+        "ticks": 1200,
+        "target_mm": 11500,
+        "min_segments": 4,
+        "max_limbs": 8,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": 11250
+      },
+      "detail": {
+        "summary": "Build a standard creature for raised slabs separated by missing spans and take it 11.50 m. Keep the rear of the body clear of the last broken edge.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e022.svg",
+        "needs": [
+          "4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 11.50 m in 20 s on Broken Causeway with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W.",
+          "Carry the back edge beyond 11250 mm."
+        ]
+      }
+    },
+    {
+      "item_id": "e023",
+      "title": "Summit Gauntlet · Traverse",
+      "brief": "Build a standard creature for a rising sequence of ledges, hollows and ramps and take it 13.00 m. Keep a regular stride as the pitch changes along the route. 4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.00 m in 20 s on Summit Gauntlet with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Run node tools/desk-check/local.mjs creatures/e023.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e023.json within 16384 bytes. 4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms. Reach 13.00 m in 20 s on Summit Gauntlet with 6 advancing half-seconds. Use 2 ground-contact limbs within 36 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e023.json",
+      "depends_on": [],
+      "points": 3,
+      "spec": {
+        "tier": "standard",
+        "course": "summit-gauntlet",
+        "ticks": 1200,
+        "target_mm": 13000,
+        "min_segments": 4,
+        "max_limbs": 8,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 21000,
+        "max_power": 36,
+        "min_active": 3,
+        "min_swing_mrad": 300,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": null,
+        "min_advances": 6,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a standard creature for a rising sequence of ledges, hollows and ramps and take it 13.00 m. Keep a regular stride as the pitch changes along the route.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 28,
+          "model": "standard",
+          "why": "Balance at least three active joints and repeat the course while trimming power."
+        },
+        "preview": "thumbs/slot-e023.svg",
+        "needs": [
+          "4–8 segments, 3 active hinges swinging 300 mrad and 2 secondary rhythms.",
+          "Reach 13.00 m in 20 s on Summit Gauntlet with 6 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 36 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e024",
+      "title": "Flat Beach · Biped",
+      "brief": "Build a showcase creature for a level strand of packed sand and take it 16.00 m. Use the even footing to turn a repeated stroke into a long glide. 3–4 segments, 2 active hinges swinging 400 mrad and 2 secondary rhythms. Reach 16.00 m in 20 s on Flat Beach with 22 advancing half-seconds. Use 2 ground-contact limbs within 30 W. Exactly two limbs may make ground contact. Run node tools/desk-check/local.mjs creatures/e024.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e024.json within 16384 bytes. 3–4 segments, 2 active hinges swinging 400 mrad and 2 secondary rhythms. Reach 16.00 m in 20 s on Flat Beach with 22 advancing half-seconds. Use 2 ground-contact limbs within 30 W. Exactly two limbs may make ground contact. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e024.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "flat-beach",
+        "ticks": 1200,
+        "target_mm": 16000,
+        "min_segments": 3,
+        "max_limbs": 4,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 2,
+        "min_swing_mrad": 400,
+        "min_harmonics": 2,
+        "min_feet": 2,
+        "max_feet": 2,
+        "min_advances": 22,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for a level strand of packed sand and take it 16.00 m. Use the even footing to turn a repeated stroke into a long glide.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e024.svg",
+        "needs": [
+          "3–4 segments, 2 active hinges swinging 400 mrad and 2 secondary rhythms.",
+          "Reach 16.00 m in 20 s on Flat Beach with 22 advancing half-seconds.",
+          "Use 2 ground-contact limbs within 30 W.",
+          "Exactly two limbs may make ground contact."
+        ]
+      }
+    },
+    {
+      "item_id": "e025",
+      "title": "Flat Beach · Endurance",
+      "brief": "Build a showcase creature for a level strand of packed sand and take it 19.50 m. Use the even footing to turn a repeated stroke into a long glide. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 19.50 m in 20 s on Flat Beach with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Run node tools/desk-check/local.mjs creatures/e025.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e025.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 19.50 m in 20 s on Flat Beach with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e025.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "flat-beach",
+        "ticks": 1200,
+        "target_mm": 19500,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for a level strand of packed sand and take it 19.50 m. Use the even footing to turn a repeated stroke into a long glide.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e025.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 19.50 m in 20 s on Flat Beach with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e026",
+      "title": "Rolling Dunes · Expedition",
+      "brief": "Build a showcase creature for rounded ridges of loose sand and take it 18.00 m. Time the recovery stroke for the far side of each dune. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 18.00 m in 20 s on Rolling Dunes with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Run node tools/desk-check/local.mjs creatures/e026.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e026.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 18.00 m in 20 s on Rolling Dunes with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e026.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "rolling-dunes",
+        "ticks": 1200,
+        "target_mm": 18000,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for rounded ridges of loose sand and take it 18.00 m. Time the recovery stroke for the far side of each dune.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e026.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 18.00 m in 20 s on Rolling Dunes with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e027",
+      "title": "Stone Steps · Expedition",
+      "brief": "Build a showcase creature for bevelled shelves rising 80 mm at a time and take it 14.50 m. Get the rear feet onto the shelf after the leading foot climbs. 4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 14.50 m in 20 s on Stone Steps with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Run node tools/desk-check/local.mjs creatures/e027.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e027.json within 16384 bytes. 4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 14.50 m in 20 s on Stone Steps with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e027.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "stone-steps",
+        "ticks": 1200,
+        "target_mm": 14500,
+        "min_segments": 4,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for bevelled shelves rising 80 mm at a time and take it 14.50 m. Get the rear feet onto the shelf after the leading foot climbs.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e027.svg",
+        "needs": [
+          "4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 14.50 m in 20 s on Stone Steps with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e028",
+      "title": "Driftwood Logs · Expedition",
+      "brief": "Build a showcase creature for low ridges with a steep lee face and take it 15.00 m. Keep ground contact as the body tips over the crest. 4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 15.00 m in 20 s on Driftwood Logs with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Run node tools/desk-check/local.mjs creatures/e028.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e028.json within 16384 bytes. 4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 15.00 m in 20 s on Driftwood Logs with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e028.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "driftwood-logs",
+        "ticks": 1200,
+        "target_mm": 15000,
+        "min_segments": 4,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for low ridges with a steep lee face and take it 15.00 m. Keep ground contact as the body tips over the crest.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e028.svg",
+        "needs": [
+          "4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 15.00 m in 20 s on Driftwood Logs with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e029",
+      "title": "Tidal Gaps · Expedition",
+      "brief": "Build a showcase creature for channels interrupting the tidal flats and take it 14.50 m. Leave enough reach for the leading foot to find the next bank. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 14.50 m in 20 s on Tidal Gaps with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 14250 mm. Run node tools/desk-check/local.mjs creatures/e029.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e029.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 14.50 m in 20 s on Tidal Gaps with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 14250 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e029.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "tidal-gaps",
+        "ticks": 1200,
+        "target_mm": 14500,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": 14250
+      },
+      "detail": {
+        "summary": "Build a showcase creature for channels interrupting the tidal flats and take it 14.50 m. Leave enough reach for the leading foot to find the next bank.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e029.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 14.50 m in 20 s on Tidal Gaps with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W.",
+          "Carry the back edge beyond 14250 mm."
+        ]
+      }
+    },
+    {
+      "item_id": "e030",
+      "title": "Low Cavern · Expedition",
+      "brief": "Build a showcase creature for a low roof above a rippled floor and take it 15.50 m. Fold the recovery stroke underneath the spine to conserve headroom. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 15.50 m in 20 s on Low Cavern with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Fit beneath a 210 mm ceiling. Run node tools/desk-check/local.mjs creatures/e030.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e030.json within 16384 bytes. 4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 15.50 m in 20 s on Low Cavern with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Fit beneath a 210 mm ceiling. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e030.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "low-cavern",
+        "ticks": 1200,
+        "target_mm": 15500,
+        "min_segments": 4,
+        "max_limbs": 6,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 210,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for a low roof above a rippled floor and take it 15.50 m. Fold the recovery stroke underneath the spine to conserve headroom.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e030.svg",
+        "needs": [
+          "4–6 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 15.50 m in 20 s on Low Cavern with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W.",
+          "Fit beneath a 210 mm ceiling."
+        ]
+      }
+    },
+    {
+      "item_id": "e031",
+      "title": "Steep Ridge · Expedition",
+      "brief": "Build a showcase creature for an ascending sequence of ridgelines and take it 13.00 m. Share the load between the front and rear feet on the ascent. 4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 13.00 m in 20 s on Steep Ridge with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Run node tools/desk-check/local.mjs creatures/e031.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e031.json within 16384 bytes. 4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 13.00 m in 20 s on Steep Ridge with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e031.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "steep-ridge",
+        "ticks": 1200,
+        "target_mm": 13000,
+        "min_segments": 4,
+        "max_limbs": 7,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for an ascending sequence of ridgelines and take it 13.00 m. Share the load between the front and rear feet on the ascent.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e031.svg",
+        "needs": [
+          "4–7 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 13.00 m in 20 s on Steep Ridge with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W."
+        ]
+      }
+    },
+    {
+      "item_id": "e032",
+      "title": "Broken Causeway · Expedition",
+      "brief": "Build a showcase creature for raised slabs separated by missing spans and take it 16.50 m. Keep the rear of the body clear of the last broken edge. 4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 16.50 m in 20 s on Broken Causeway with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 16250 mm. Run node tools/desk-check/local.mjs creatures/e032.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e032.json within 16384 bytes. 4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 16.50 m in 20 s on Broken Causeway with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Carry the back edge beyond 16250 mm. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e032.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "broken-causeway",
+        "ticks": 1200,
+        "target_mm": 16500,
+        "min_segments": 4,
+        "max_limbs": 8,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": 16250
+      },
+      "detail": {
+        "summary": "Build a showcase creature for raised slabs separated by missing spans and take it 16.50 m. Keep the rear of the body clear of the last broken edge.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e032.svg",
+        "needs": [
+          "4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 16.50 m in 20 s on Broken Causeway with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W.",
+          "Carry the back edge beyond 16250 mm."
+        ]
+      }
+    },
+    {
+      "item_id": "e033",
+      "title": "Summit Gauntlet · Expedition",
+      "brief": "Build a showcase creature for a rising sequence of ledges, hollows and ramps and take it 19.00 m. Keep a regular stride as the pitch changes along the route. 4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 19.00 m in 20 s on Summit Gauntlet with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Run node tools/desk-check/local.mjs creatures/e033.json.",
+      "acceptance": "One original UTF-8 genome at creatures/e033.json within 16384 bytes. 4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms. Reach 19.00 m in 20 s on Summit Gauntlet with 20 advancing half-seconds. Use 3 ground-contact limbs within 30 W. Pass the spawn, control, originality and stability rules in docs/FORMAT.md.",
+      "check_kind": "auto",
+      "slot_path": "creatures/e033.json",
+      "depends_on": [],
+      "points": 6,
+      "spec": {
+        "tier": "showcase",
+        "course": "summit-gauntlet",
+        "ticks": 1200,
+        "target_mm": 19000,
+        "min_segments": 4,
+        "max_limbs": 8,
+        "max_mass": 12,
+        "max_joint_torque": 6000,
+        "max_total_torque": 24000,
+        "max_power": 30,
+        "min_active": 3,
+        "min_swing_mrad": 400,
+        "min_harmonics": 3,
+        "min_feet": 3,
+        "max_feet": null,
+        "min_advances": 20,
+        "ceiling": 0,
+        "min_tail_x": null
+      },
+      "detail": {
+        "summary": "Build a showcase creature for a rising sequence of ledges, hollows and ramps and take it 19.00 m. Keep a regular stride as the pitch changes along the route.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 55,
+          "model": "heavy",
+          "why": "Coordinate a richer body in a constrained power budget and compare several families of gaits."
+        },
+        "preview": "thumbs/slot-e033.svg",
+        "needs": [
+          "4–8 segments, 3 active hinges swinging 400 mrad and 3 secondary rhythms.",
+          "Reach 19.00 m in 20 s on Summit Gauntlet with 20 advancing half-seconds.",
+          "Use 3 ground-contact limbs within 30 W."
+        ]
+      }
+    }
+  ],
+  "courses": {
+    "flat-beach": {
+      "name": "flat-beach",
+      "spacing": 55,
+      "heights": [
+        0,
+        0
+      ],
+      "rise": 0,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85
+    },
+    "rolling-dunes": {
+      "name": "rolling-dunes",
+      "spacing": 55,
+      "heights": [
+        0,
+        5,
+        14,
+        22,
+        24,
+        18,
+        9,
+        3,
+        0
+      ],
+      "rise": 0,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85,
+      "repeats": 12
+    },
+    "stone-steps": {
+      "name": "stone-steps",
+      "spacing": 55,
+      "heights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        50,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "rise": 80,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85,
+      "repeats": 6
+    },
+    "driftwood-logs": {
+      "name": "driftwood-logs",
+      "spacing": 55,
+      "heights": [
+        0,
+        0,
+        0,
+        4,
+        20,
+        25,
+        6,
+        0,
+        0
+      ],
+      "rise": 0,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85
+    },
+    "tidal-gaps": {
+      "name": "tidal-gaps",
+      "spacing": 55,
+      "heights": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rise": 0,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85
+    },
+    "low-cavern": {
+      "name": "low-cavern",
+      "spacing": 55,
+      "heights": [
+        0,
+        0,
+        3,
+        5,
+        4,
+        0
+      ],
+      "rise": 0,
+      "ceiling": 280,
+      "gravity": 9.81,
+      "friction": 0.85
+    },
+    "steep-ridge": {
+      "name": "steep-ridge",
+      "spacing": 55,
+      "heights": [
+        0,
+        5,
+        14,
+        25,
+        35,
+        39,
+        36,
+        33,
+        32
+      ],
+      "rise": 32,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85
+    },
+    "crater-basins": {
+      "name": "crater-basins",
+      "spacing": 55,
+      "heights": [
+        0,
+        -3,
+        -14,
+        -30,
+        -34,
+        -26,
+        -12,
+        -2,
+        0
+      ],
+      "rise": 0,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85
+    },
+    "broken-causeway": {
+      "name": "broken-causeway",
+      "spacing": 55,
+      "heights": [
+        0,
+        0,
+        4,
+        4,
+        4,
+        4,
+        2,
+        null,
+        0,
+        0,
+        0
+      ],
+      "rise": 0,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85
+    },
+    "summit-gauntlet": {
+      "name": "summit-gauntlet",
+      "spacing": 55,
+      "heights": [
+        0,
+        2,
+        9,
+        20,
+        20,
+        20,
+        12,
+        5,
+        4,
+        0,
+        -5,
+        5,
+        12
+      ],
+      "rise": 12,
+      "ceiling": 0,
+      "gravity": 9.81,
+      "friction": 0.85,
+      "repeats": 14
+    }
+  }
+}

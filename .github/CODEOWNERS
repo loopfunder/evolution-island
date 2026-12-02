@@ -1,0 +1,21 @@
+# Every protected path needs the creator's review. Contributors only ever add
+# a file under creatures/ through the desk; those are merged by the trusted stage.
+/tools/              @msanchezgrice
+/.github/            @msanchezgrice
+/desk/               @msanchezgrice
+/tests/              @msanchezgrice
+/test/               @msanchezgrice
+/docs/               @msanchezgrice
+/src/                @msanchezgrice
+/index.html          @msanchezgrice
+/creatures/index.json  @msanchezgrice
+/package.json        @msanchezgrice
+/README.md           @msanchezgrice
+/CONTRIBUTING.md     @msanchezgrice
+/SECURITY.md         @msanchezgrice
+/LICENSE             @msanchezgrice
+/LICENSE-CREATURES     @msanchezgrice
+/NOTICE              @msanchezgrice
+/.gitignore          @msanchezgrice
+/courses/            @msanchezgrice
+/thumbs/             @msanchezgrice
