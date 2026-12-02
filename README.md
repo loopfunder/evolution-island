@@ -40,3 +40,11 @@ The engine is in `src/physics.js`, terrain in `courses/`, genomes in `creatures/
 Set Pages to GitHub Actions, allow fork pull-request checks with read-only access, and require the trusted desk check and owner review on protected paths. Restrict branch deletion, force pushes and bypass. Allow the desk app to manage its desk branches. Recheck the exact candidate against the current base before merging. Catalogue validation on main catches collisions between candidates admitted against older inventories.
 
 Code uses Apache-2.0. Genomes use CC BY 4.0. Credit the builder in the published index when reusing a genome. [Code licence](LICENSE) · [Genome licence](LICENSE-CREATURES) · [Attribution](NOTICE)
+
+### Watch the collection grow
+
+The field guide shows current builders beside their courses and lists recent arrivals in Happening now. Open **Replay the collection** or visit `?replay=1` to step through recorded arrivals and withdrawals. **Watch a replay** opens the separate motion study of one specimen.
+
+When desk history is unavailable, the collection replay uses the published archive order and labels undated records. Visitor markers can be hidden. Reduced-motion visitors can turn them on with **Show visitors**.
+
+To export the current collection replay, use an environment with Chromium, Playwright Core and FFmpeg already available. Run `npm run serve`, then `node tools/make-replay.mjs http://127.0.0.1:8080/`. The tool writes `shots/replay.webm` and `shots/replay.jpg`. To capture current credits on a deployed site, pass its public project URL. Set `REPLAY_PLAYWRIGHT` to an existing Playwright module path when needed.

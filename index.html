@@ -80,7 +80,25 @@
             </div>
           </div>
           <p class="intro">Choose a specimen to inspect its anatomy and replay its recorded run.</p>
+          <section id="station" aria-label="Field guide activity">
+            <div class="station-heading"><h3 id="station-title">Happening now</h3>
+              <div class="station-actions">
+                <a id="history-link" href="?replay=1#guide">Replay the collection</a>
+                <button id="visitors" type="button" aria-pressed="false">Show visitors</button>
+                <span id="people"></span>
+                <a id="return-live" href="#guide" hidden>Back to live</a>
+              </div>
+            </div>
+            <p id="activity-feed" aria-live="polite" aria-atomic="true">Reading field station activity…</p>
+            <div id="history-tools" hidden>
+              <button type="button" id="history-play">Play</button>
+              <label>Collection history <input id="history-scrub" aria-label="Collection history position" type="range" min="0" value="0"></label>
+              <label>Speed <select id="history-speed"><option value="1">1×</option><option value="4">4×</option><option value="16">16×</option></select></label>
+              <output id="history-count"></output>
+            </div>
+          </section>
           <div id="cards" class="cards"></div>
+          <ul id="former" hidden aria-label="Earlier field records"></ul>
           <p id="status" role="status">Loading the island catalogue…</p>
         </section>
         <section id="slots">

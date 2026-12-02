@@ -1,3 +1,4 @@
+import { attachStation } from './station-view.js';
 import { makeRun, surface, endpoints } from './physics.js';
 const $ = (s) => document.querySelector(s);
 const esc = (s) =>
@@ -14,7 +15,7 @@ const meters = (mm) => (mm / 1000).toFixed(2) + ' m';
 const desk = 'https://loopfunder.com/help-build/evolution-island';
 const colors = ['#497670', '#b3713d', '#6c8951', '#927048', '#6b7296'];
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-let catalog,
+let historyIds=null, station, catalog,
   pieces,
   active,
   racers = [],
@@ -30,19 +31,24 @@ async function init() {
   const response = await fetch('./creatures/index.json');
   if (!response.ok) throw Error('catalogue unavailable');
   catalog = await response.json();
-  pieces = catalog.creatures
-    .slice()
-    .sort(
-      (a, b) =>
-        ({ showcase: 0, standard: 1, starter: 2 })[a.spec.tier] -
-          { showcase: 0, standard: 1, starter: 2 }[b.spec.tier] || a.genome.id.localeCompare(b.genome.id),
-    );
-  $('#population').textContent = pieces.length;
-  $('#habitats').textContent = Object.keys(catalog.courses).length;
-  $('#vacancies').textContent = catalog.slots.length;
+  function useIndex(index) {
+    catalog = index;
+    pieces = catalog.creatures
+      .slice()
+      .sort(
+        (a, b) =>
+          ({ showcase: 0, standard: 1, starter: 2 })[a.spec.tier] -
+            { showcase: 0, standard: 1, starter: 2 }[b.spec.tier] || a.genome.id.localeCompare(b.genome.id),
+      );
+    $('#population').textContent = pieces.length;
+    $('#habitats').textContent = Object.keys(catalog.courses).length;
+    $('#vacancies').textContent = catalog.slots.length;
+
+    const order = [...new Set(pieces.map((p) => p.genome.course))];
+    pieces.sort((a, b) => order.indexOf(a.genome.course) - order.indexOf(b.genome.course));
+  }
+  useIndex(catalog);
   for (const course of Object.keys(catalog.courses)) $('#filter').add(new Option(pretty(course), course));
-  const order = [...new Set(pieces.map((p) => p.genome.course))];
-  pieces.sort((a, b) => order.indexOf(a.genome.course) - order.indexOf(b.genome.course));
   $('#hab-race').onclick = () => {
     active = pieces.find((p) => p.genome.course === $('#filter').value);
     if (!active) return;
@@ -59,19 +65,25 @@ async function init() {
   cards();
   slots();
   route();
+  station=attachStation({
+    read:()=>catalog,
+    display(index){useIndex(index);cards();slots();},
+    frame(ids){historyIds=ids ? new Set(ids) : null;cards();},
+  });
 }
 function cards() {
   const selection = $('#filter').value,
-    shown = pieces.filter((p) => !selection || p.genome.course === selection);
+    shown = pieces.filter((p) => (!selection || p.genome.course === selection) && (!historyIds || historyIds.has(p.genome.id)));
   const cards = $('#cards');
   $('#hab-race').hidden = !selection || !shown.length;
   cards.innerHTML = shown
     .map(
       ({ genome: g, author, stats: s, preview }) =>
-        `<a class="card" href="#${g.id}" aria-label="${esc(g.title)}, ${pretty(g.course)}, ${s.limbs} segments, ${meters(s.distance)}, ${g.controller.base_freq_mhz / 1000} hertz, by ${esc(author)}. Inspect specimen."><img width="440" height="208" src="./${preview}" alt=""><div class="card-body"><div class="meta">${pretty(g.course)} &nbsp; / &nbsp; ${g.id.toUpperCase()}</div><h3>${esc(g.title)}</h3><span class="by">Recorded by ${esc(author)}</span><div class="card-foot"><span><b>${(s.distance / 1000).toFixed(2)}</b> m travelled &nbsp;·&nbsp; ${s.limbs} segments</span><span class="open">Inspect ↗</span></div></div></a>`,
+        `<a class="card" data-id="${g.id}" href="#${g.id}" aria-label="${esc(g.title)}, ${pretty(g.course)}, ${s.limbs} segments, ${meters(s.distance)}, ${g.controller.base_freq_mhz / 1000} hertz, by ${esc(author)}. Inspect specimen."><img width="440" height="208" src="./${preview}" alt=""><div class="card-body"><div class="meta">${pretty(g.course)} &nbsp; / &nbsp; ${g.id.toUpperCase()}</div><h3>${esc(g.title)}</h3><span class="by">Recorded by ${esc(author)}</span><div class="card-foot"><span><b>${(s.distance / 1000).toFixed(2)}</b> m travelled &nbsp;·&nbsp; ${s.limbs} segments</span><span class="open">Inspect ↗</span></div></div></a>`,
     )
     .join('');
-  $('#status').textContent = shown.length
+  station?.decorate();
+  $('#status').textContent = shown.length || historyIds
     ? ''
     : 'No specimens recorded here yet. Explore the open course slots below.';
 }
@@ -80,8 +92,9 @@ function slots() {
     .filter((i) => i.detail.tier === $('#difficulty').value)
     .sort((a, b) => a.item_id.localeCompare(b.item_id));
   $('#openings').innerHTML = matches.length
-    ? `<div class="slot-list">${matches.map((i) => `<details class="slot"><summary><img loading="lazy" src="./${i.detail.preview}" alt=""><span><strong>${esc(i.title)}</strong><span class="slot-meta">${i.item_id.toUpperCase()} · ${i.detail.tier} · ~${i.detail.effort.minutes} min</span><span class="slot-goal">Goal ${i.spec.target_mm / 1000} m</span></span></summary><div class="slot-info"><p>${esc(i.detail.summary)}</p><ul>${i.detail.needs.map((n) => '<li>' + esc(n) + '</li>').join('')}</ul><p>${i.points} points · ${esc(i.detail.effort.model)} compute. ${esc(i.detail.effort.why)}</p><a href="${desk}?claim=${encodeURIComponent(i.item_id)}">Claim this course slot ↗</a></div></details>`).join('')}</div>`
+    ? `<div class="slot-list">${matches.map((i) => `<details class="slot" data-id="${i.item_id}"><summary><img loading="lazy" src="./${i.detail.preview}" alt=""><span><strong>${esc(i.title)}</strong><span class="slot-meta">${i.item_id.toUpperCase()} · ${i.detail.tier} · ~${i.detail.effort.minutes} min</span><span class="slot-goal">Goal ${i.spec.target_mm / 1000} m</span></span></summary><div class="slot-info"><p>${esc(i.detail.summary)}</p><ul>${i.detail.needs.map((n) => '<li>' + esc(n) + '</li>').join('')}</ul><p>${i.points} points · ${esc(i.detail.effort.model)} compute. ${esc(i.detail.effort.why)}</p><p>Reserve this course on the desk and give its instructions to your agent.</p><a href="${desk}?claim=${encodeURIComponent(i.item_id)}">Claim this course slot ↗</a></div></details>`).join('')}</div>`
     : '<p>Every slot in this tier is filled.</p>';
+  station?.decorate();
 }
 function stop() {
   running = false;

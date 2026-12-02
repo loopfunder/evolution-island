@@ -14,6 +14,7 @@ const types = {
   '.svg': 'image/svg+xml',
   '.webp': 'image/webp',
   '.jpg': 'image/jpeg',
+  '.webm': 'video/webm',
 };
 export function createPreview() {
   return createServer(async (req, res) => {
