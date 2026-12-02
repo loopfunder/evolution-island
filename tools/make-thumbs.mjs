@@ -10,6 +10,8 @@ const palettes = [
   ['#dbe6e1', '#467578', '#9ab4a2'],
 ];
 const fmt = (v) => Number(v.toFixed(2));
+const mix = (a, b, t) =>
+  '#' + [1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
 const esc = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 export function plate(item, genome, course) {
   const t = ['starter', 'standard', 'showcase'].indexOf(item.spec.tier),
@@ -34,20 +36,27 @@ export function plate(item, genome, course) {
     const scale = Math.min(322 / (maxX - minX), 127 / (maxY - minY)),
       cx = (minX + maxX) / 2,
       cy = (minY + maxY) / 2;
+    // Lit-cylinder segments, metal hinge pins and a soft contact shadow; geometry is unchanged.
+    const lit = (id, y1, y2) =>
+      `<linearGradient id="${id}" x1="0" y1="${y1}" x2="0" y2="${y2}"><stop offset="0" stop-color="${mix(shade, '#fff6dc', 0.45)}"/><stop offset=".3" stop-color="${shade}"/><stop offset=".62" stop-color="${shade}"/><stop offset="1" stop-color="${mix(shade, ink, 0.45)}"/></linearGradient>`;
     parts.push(
-      `<ellipse cx="220" cy="${fmt(108 + ((maxY - minY) * scale) / 2 + 7)}" rx="${fmt((maxX - minX) * scale * 0.45)}" ry="4" fill="${ink}" opacity=".11"/>`,
+      `<defs>${lit('lit', 0, 1)}${lit('litf', 1, 0)}<radialGradient id="pin" cx=".36" cy=".32" r=".78"><stop offset="0" stop-color="#fffbe9"/><stop offset=".5" stop-color="${paper}"/><stop offset="1" stop-color="${mix(paper, ink, 0.35)}"/></radialGradient><radialGradient id="shadow"><stop offset="0" stop-color="${ink}" stop-opacity=".26"/><stop offset=".6" stop-color="${ink}" stop-opacity=".12"/><stop offset="1" stop-color="${ink}" stop-opacity="0"/></radialGradient></defs>`,
+      `<ellipse cx="220" cy="${fmt(108 + ((maxY - minY) * scale) / 2 + 7)}" rx="${fmt((maxX - minX) * scale * 0.52)}" ry="7" fill="url(#shadow)"/>`,
     );
     for (const b of [...body].reverse()) {
       const x = fmt(220 + (b.x - b.rx - cx) * scale),
         y = fmt(103 - (b.y - b.ry - cy) * scale),
         l = fmt(b.l * scale),
-        r = fmt(b.r * scale);
+        r = fmt(b.r * scale),
+        turn = (-b.a * 180) / Math.PI;
+      const grad = Math.cos((turn * Math.PI) / 180) >= 0 ? 'lit' : 'litf',
+        streak = fmt(-r * (grad === 'lit' ? 0.48 : -0.48));
       parts.push(
-        `<g transform="translate(${x} ${y}) rotate(${fmt((-b.a * 180) / Math.PI)})"><rect x="${-r}" y="${-r}" width="${l + 2 * r}" height="${2 * r}" rx="${r}" fill="${shade}" stroke="${ink}" stroke-width="1.8"/><rect x="${-r * 0.75}" y="${-r * 0.76}" width="${l + 1.5 * r}" height="${1.12 * r}" rx="${r * 0.65}" fill="${light}"/><rect x="${-r}" y="${-r}" width="${l + 2 * r}" height="${2 * r}" rx="${r}" fill="url(#h)"/><path d="M${r} 0H${l - r}" stroke="${ink}" stroke-dasharray="5 3" opacity=".63"/>`,
+        `<g transform="translate(${x} ${y}) rotate(${fmt(turn)})"><rect x="${-r}" y="${-r}" width="${l + 2 * r}" height="${2 * r}" rx="${r}" fill="url(#${grad})" stroke="${ink}" stroke-width="1.8"/><path d="M${fmt(r * 0.2)} ${streak}H${fmt(l - r * 0.2)}" stroke="#fff" stroke-width="${fmt(Math.max(1, r * 0.28))}" stroke-linecap="round" opacity=".42"/><path d="M${r} 0H${l - r}" stroke="${ink}" stroke-dasharray="5 3" opacity=".3"/>`,
       );
       for (const h of [0, l])
         parts.push(
-          `<circle cx="${h}" r="${r * 0.66}" fill="${paper}" stroke="${ink}" stroke-width="1.5"/><circle cx="${h}" r="${r * 0.25}" fill="${ink}"/>`,
+          `<circle cx="${h}" r="${r * 0.66}" fill="url(#pin)" stroke="${ink}" stroke-width="1.5"/><circle cx="${h}" r="${r * 0.25}" fill="${ink}"/>`,
         );
       parts.push('</g>');
     }

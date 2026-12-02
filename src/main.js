@@ -1,6 +1,7 @@
 import { attachStation } from './station-view.js';
 import { countLine, offeredSlots, readBoardWithRetry } from './station.js';
 import { makeRun, surface, endpoints } from './physics.js';
+import { drawScene } from './render.js';
 const $ = (s) => document.querySelector(s);
 const esc = (s) =>
   String(s).replace(
@@ -270,80 +271,16 @@ function drawLane(ctx, w, h, off, p, snap, idx, hero = false) {
   ctx.beginPath();
   ctx.rect(0, off, w, h);
   ctx.clip();
-  ctx.fillStyle = idx % 2 ? '#eee7d4' : '#e4ebdb';
-  ctx.fillRect(0, off, w, h);
-  ctx.strokeStyle = '#44694c22';
-  ctx.lineWidth = 1;
-  for (let m = Math.floor(left * 4); m <= (left + w / scale) * 4; m++) {
-    ctx.beginPath();
-    ctx.moveTo(X(m / 4), off);
-    ctx.lineTo(X(m / 4), off + h);
-    ctx.stroke();
-  }
-  const path = new Path2D();
-  path.moveTo(-1, off + h);
-  for (let x = -1; x <= w + 3; x += 2) path.lineTo(x, Y(surface(course, left + x / scale).height));
-  path.lineTo(w + 3, off + h);
-  path.closePath();
-  ctx.fillStyle = '#b7b596';
-  ctx.fill(path);
-  ctx.strokeStyle = '#667d5d';
-  ctx.stroke(path);
-  ctx.save();
-  ctx.clip(path);
-  ctx.strokeStyle = '#717e5f77';
-  for (let y = off + 9; y < off + h + 20; y += 9) {
-    ctx.beginPath();
-    for (let x = 0; x < w + 6; x += 5) ctx.lineTo(x, y + 3 * Math.sin(x / 50 + left + y / 30));
-    ctx.stroke();
-  }
-  ctx.restore();
-  if (course.ceiling) {
-    ctx.fillStyle = '#6d7c65';
-    ctx.fillRect(0, off, w, Math.max(0, Y(course.ceiling / 1000) - off));
-  }
-  const body = (parts, alpha) => {
-    ctx.globalAlpha = alpha;
-    ctx.lineCap = 'round';
-    for (const [ax, ay, bx, by, r] of [...parts].reverse()) {
-      const a = X(ax),
-        b = Y(ay),
-        c = X(bx),
-        d = Y(by);
-      for (const [width, color] of [
-        [Math.max(4, 2 * r * scale + 2), '#2c4237'],
-        [Math.max(2, 2 * r * scale - 1), tint],
-      ]) {
-        ctx.lineWidth = width;
-        ctx.strokeStyle = color;
-        ctx.beginPath();
-        ctx.moveTo(a, b);
-        ctx.lineTo(c, d);
-        ctx.stroke();
-      }
-      for (const [x, y] of [
-        [a, b],
-        [c, d],
-      ]) {
-        ctx.fillStyle = '#f3e5b8';
-        ctx.beginPath();
-        ctx.arc(x, y, Math.max(1.5, r * scale * 0.53), 0, 7);
-        ctx.fill();
-        ctx.fillStyle = '#354837';
-        ctx.beginPath();
-        ctx.arc(x, y, Math.max(0.8, r * scale * 0.21), 0, 7);
-        ctx.fill();
-      }
-    }
-  };
+  const bodies = [];
   if (reduce.matches && !hero) {
     for (const [back, alpha] of [
       [30, 0.12],
       [15, 0.23],
     ])
-      if (frame >= back) body(frames[idx][Math.min(frames[idx].length - 1, frame - back)].body, alpha);
+      if (frame >= back) bodies.push({ parts: frames[idx][Math.min(frames[idx].length - 1, frame - back)].body, alpha });
   }
-  body(snap.body, 1);
+  bodies.push({ parts: snap.body, alpha: 1 });
+  drawScene(ctx, { w, h, off, course, tint, X, Y, left, scale, idx, bodies });
   if (!hero && $('#bones').checked) {
     ctx.lineCap = 'round';
     ctx.lineWidth = 1.6;
