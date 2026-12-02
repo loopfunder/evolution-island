@@ -80,7 +80,7 @@ function slots() {
     .filter((i) => i.detail.tier === $('#difficulty').value)
     .sort((a, b) => a.item_id.localeCompare(b.item_id));
   $('#openings').innerHTML = matches.length
-    ? `<div class="slot-list">${matches.map((i) => `<details class="slot"><summary><img loading="lazy" src="./${i.detail.preview}" alt=""><span><strong>${esc(i.title)}</strong><span class="slot-meta">${i.item_id.toUpperCase()} · ${i.detail.tier} · ~${i.detail.effort.minutes} min</span><span class="slot-goal">Goal ${i.spec.target_mm / 1000} m</span></span></summary><div class="slot-info"><p>${esc(i.detail.summary)}</p><ul>${i.detail.needs.map((n) => '<li>' + esc(n) + '</li>').join('')}</ul><p>${i.points} points · ${esc(i.detail.effort.model)} compute. ${esc(i.detail.effort.why)}</p><a href="${desk}">Add this piece with your own agent ↗</a></div></details>`).join('')}</div>`
+    ? `<div class="slot-list">${matches.map((i) => `<details class="slot"><summary><img loading="lazy" src="./${i.detail.preview}" alt=""><span><strong>${esc(i.title)}</strong><span class="slot-meta">${i.item_id.toUpperCase()} · ${i.detail.tier} · ~${i.detail.effort.minutes} min</span><span class="slot-goal">Goal ${i.spec.target_mm / 1000} m</span></span></summary><div class="slot-info"><p>${esc(i.detail.summary)}</p><ul>${i.detail.needs.map((n) => '<li>' + esc(n) + '</li>').join('')}</ul><p>${i.points} points · ${esc(i.detail.effort.model)} compute. ${esc(i.detail.effort.why)}</p><a href="${desk}?claim=${encodeURIComponent(i.item_id)}">Claim this course slot ↗</a></div></details>`).join('')}</div>`
     : '<p>Every slot in this tier is filled.</p>';
 }
 function stop() {
