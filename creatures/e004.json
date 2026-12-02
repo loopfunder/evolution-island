@@ -1,0 +1,62 @@
+{
+  "id": "e004",
+  "course": "flat-beach",
+  "title": "Coastal Reedwalker",
+  "parent_id": null,
+  "description": "Through tick 300, 2 limbs touch the ground. First limb contact occurs at tick 5.",
+  "body": {
+    "root": {
+      "x": -125,
+      "y": 171,
+      "angle_mrad": 4,
+      "length": 257,
+      "radius": 9,
+      "density": 50
+    },
+    "limbs": [
+      {
+        "parent": 0,
+        "attach": 16,
+        "length": 141,
+        "radius": 12,
+        "density": 127,
+        "rest_angle_mrad": -1896,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 1930
+      },
+      {
+        "parent": 0,
+        "attach": 1000,
+        "length": 175,
+        "radius": 18,
+        "density": 66,
+        "rest_angle_mrad": -940,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -160,
+        "max_torque": 2315
+      }
+    ]
+  },
+  "controller": {
+    "base_freq_mhz": 2256,
+    "joints": [
+      {
+        "amp_mrad": 1600,
+        "phase_mrad": -76,
+        "offset_mrad": -1851,
+        "harm2_amp_mrad": 423,
+        "harm2_phase_mrad": 2803,
+        "ground_gain": 232
+      },
+      {
+        "amp_mrad": 1240,
+        "phase_mrad": 2287,
+        "offset_mrad": -1020,
+        "harm2_amp_mrad": 80,
+        "harm2_phase_mrad": 1305,
+        "ground_gain": 149
+      }
+    ]
+  }
+}
