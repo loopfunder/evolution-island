@@ -1,0 +1,81 @@
+{
+  "id": "e014",
+  "course": "flat-beach",
+  "title": "Three-Legged Sand Strider",
+  "parent_id": null,
+  "description": "At tick 600, the body reaches 9174 mm from spawn. At the finish it reaches 18642 mm.",
+  "body": {
+    "root": {
+      "x": -110,
+      "y": 247,
+      "angle_mrad": 7,
+      "length": 232,
+      "radius": 20,
+      "density": 82
+    },
+    "limbs": [
+      {
+        "parent": 0,
+        "attach": 0,
+        "length": 138,
+        "radius": 26,
+        "density": 125,
+        "rest_angle_mrad": -1908,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -200,
+        "max_torque": 2291
+      },
+      {
+        "parent": 0,
+        "attach": 500,
+        "length": 175,
+        "radius": 13,
+        "density": 50,
+        "rest_angle_mrad": -2041,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -200,
+        "max_torque": 1220
+      },
+      {
+        "parent": 0,
+        "attach": 1000,
+        "length": 208,
+        "radius": 13,
+        "density": 100,
+        "rest_angle_mrad": -1720,
+        "min_angle_mrad": -3100,
+        "max_angle_mrad": -200,
+        "max_torque": 2085
+      }
+    ]
+  },
+  "controller": {
+    "base_freq_mhz": 3663,
+    "joints": [
+      {
+        "amp_mrad": 685,
+        "phase_mrad": -1582,
+        "offset_mrad": -1711,
+        "harm2_amp_mrad": 72,
+        "harm2_phase_mrad": -3608,
+        "ground_gain": -232
+      },
+      {
+        "amp_mrad": 408,
+        "phase_mrad": -872,
+        "offset_mrad": -1611,
+        "harm2_amp_mrad": 453,
+        "harm2_phase_mrad": -3757,
+        "ground_gain": -406
+      },
+      {
+        "amp_mrad": 957,
+        "phase_mrad": 130,
+        "offset_mrad": -1346,
+        "harm2_amp_mrad": 444,
+        "harm2_phase_mrad": -2218,
+        "ground_gain": 16
+      }
+    ]
+  }
+}
