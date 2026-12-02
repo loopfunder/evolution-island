@@ -74,7 +74,7 @@ export function attachStation({read,display,frame}) {
     const count=part.ids.length+part.former.length;
     const info=[date,count+(count===1?' specimen':' specimens')];
     if(pos===book.length)info.push(book.partial?'Latest published guide · partial history':'Latest published guide');
-    if(part.title && part.date)info.push((part.removed?'Removed ':'Placed ')+part.title);
+    if(part.title && part.date)info.push('Placed '+part.title);
     const text=info.join(' · ');
     range.setAttribute('aria-valuetext',text);id('history-count').textContent=text;
   }

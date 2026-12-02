@@ -8,7 +8,7 @@
       name="description"
       content="A living field guide to simulated creatures. Watch articulated bodies move across ten island habitats and evolve one of your own."
     />
-    <meta property="og:image" content="./src/island.webp" />
+    <meta property="og:image" content="https://loopfunder.github.io/evolution-island/shots/world.jpg" />
     <title>Evolution Island — Creature field station</title>
     <link rel="icon" href="./src/mark.svg" />
     <link rel="stylesheet" href="./src/desk-kit.css" />
@@ -30,15 +30,6 @@
     </header>
     <main>
       <section class="hero">
-        <img
-          class="cover"
-          src="./src/island.webp"
-          srcset="./src/island-small.webp 1140w, ./src/island.webp 2000w"
-          sizes="(max-width: 720px) 1100px, 100vw"
-          fetchpriority="high"
-          alt="An illustrated island of forested basalt spires and ochre cliffs above a turquoise bay."
-        />
-        <div class="shade"></div>
         <div class="wrap hero-inner">
           <div class="hero-copy">
             <div class="eyebrow hero-label"><i></i> Virtual ecology field station</div>
@@ -52,16 +43,16 @@
               ><a class="ghost" href="#guide">Browse specimens <span aria-hidden="true">↓</span></a>
             </div>
           </div>
+          <figure class="hero-plate">
+            <canvas id="hero-stage" role="img" aria-label="Built specimens replaying their recorded runs under the island physics."></canvas>
+            <figcaption><span class="plate-note">Field plate 01 / Built specimens, replayed live</span><span id="hero-key"></span></figcaption>
+          </figure>
         </div>
-        <span class="plate-note">FIELD PLATE 01 &nbsp; / &nbsp; ISLAND PANORAMA</span>
       </section>
       <div class="band">
         <div class="wrap counters">
-          <span><b id="population">—</b> recorded specimens</span
-          ><span><b id="habitats">—</b> island courses</span
-          ><span
-            ><a href="#slots"><b id="vacancies">—</b> open slots</a></span
-          >
+          <span id="count-line"><b id="count-built">—</b><span id="count-parts"></span><a id="count-desk" href="#slots" hidden></a></span
+          ><span><b id="habitats">—</b> island courses</span>
         </div>
       </div>
       <div class="wrap archive">

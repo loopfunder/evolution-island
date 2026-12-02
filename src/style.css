@@ -788,3 +788,57 @@ meter {
 @keyframes landed { from { box-shadow: 0 0 0 4px #698f78; } }
 @media (prefers-reduced-motion: reduce) { .slot[data-state], .card[data-arrived] { animation: none; } }
 #station [hidden], #former[hidden], #slots[hidden] { display: none; }
+
+/* Hero: the copy beside a live plate of built specimens (replaces the painted panorama). */
+.hero .hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(28px, 4vw, 64px);
+  align-items: center;
+}
+.hero-plate {
+  margin: 0;
+  background: #f4efdd;
+  border: 1px solid #d6dcb8;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 14px 40px #0a1f1966;
+}
+.hero-plate canvas {
+  display: block;
+  width: 100%;
+}
+.hero-plate figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #1a3127;
+  color: #dfe8c4;
+  font: 11px/1.4 var(--mono);
+}
+.hero-plate .plate-note {
+  position: static;
+  background: none;
+  padding: 0;
+  text-shadow: none;
+  color: #f4f2dc;
+}
+#count-line a {
+  color: inherit;
+}
+@media (max-width: 720px) {
+  .hero .hero-inner {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    padding: 34px 0 30px;
+    gap: 24px;
+  }
+  .hero-plate .plate-note {
+    font-size: 9px;
+  }
+  .counters #count-line {
+    max-width: 68%;
+  }
+}

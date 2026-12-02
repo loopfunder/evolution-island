@@ -45,14 +45,13 @@ export function historyFrames(pieces, timeline) {
   const current = new Set(), formerIds = new Set(), steps = [];
   for (const [occurrence,row] of (timeline?.items ?? []).slice(0,5000).entries()) {
     if (!stationSlot(row?.item_id) || !validDate(row.accepted_at)) continue;
-    const former = validDate(row.removed_at) && Date.parse(row.removed_at) >= Date.parse(row.accepted_at);
+    // A removed specimen never appears in the public replay; a refill arrives as a normal placement.
     const id = row.item_id;
-    if (former) formerIds.add(id);
-    else if (published.has(id)) current.add(id);
+    if (validDate(row.removed_at)) { formerIds.add(id); continue; }
+    if (published.has(id)) current.add(id);
     else continue;
-    const piece = {id, occurrence, former, title:label(row.title) || id, handle:handle(row.handle)};
+    const piece = {id, occurrence, former:false, title:label(row.title) || id, handle:handle(row.handle)};
     steps.push({piece, at:row.accepted_at, time:Date.parse(row.accepted_at)});
-    if (former) steps.push({piece, at:row.removed_at, time:Date.parse(row.removed_at), removed:true});
   }
   for (const p of pieces) {
     const id = p.genome.id;
@@ -72,9 +71,46 @@ export function historyFrames(pieces, timeline) {
       const former = [...visible.values()].filter(x=>x.former);
       return {ids:stop===steps.length ? ids : ids.filter(id=>visible.has(id) && !visible.get(id).former),
         former:stop===steps.length ? [] : former, date:steps[stop-1]?.at ?? null,
-        title:steps[stop-1]?.piece.title, removed:Boolean(steps[stop-1]?.removed)};
+        title:steps[stop-1]?.piece.title};
     },
   };
+}
+
+// Founding specimens are built pieces that are not desk tickets. The contributors' built number and the
+// open/ticket numbers come only from the desk's public board read; without it no open/ticket numbers show.
+const FOUNDING = new Set(['e001','e002','e003']);
+export function readBoard(reply) {
+  if (reply?.project?.slug !== 'evolution-island' || !Array.isArray(reply.items)) throw Error('Invalid board');
+  const items = new Map();
+  for (const row of reply.items) if (stationSlot(row?.item_id) && typeof row.state === 'string') items.set(row.item_id, row.state);
+  return items;
+}
+export function countLine(creatures, board) {
+  const ids = creatures.map(p => p.genome.id);
+  const word = n => n === 1 ? 'specimen' : 'specimens';
+  if (!(board instanceof Map)) {
+    const founding = ids.filter(id => FOUNDING.has(id)).length;
+    return {built:ids.length+' '+word(ids.length)+' built', parts:founding+' founding, '+(ids.length-founding)+' by contributors', desk:''};
+  }
+  const states = [...board.values()];
+  const founding = ids.filter(id => !board.has(id)).length;
+  const merged = states.filter(s => s === 'merged').length;
+  const open = states.filter(s => s === 'open').length;
+  const built = founding+merged;
+  return {built:built+' '+word(built)+' built', parts:founding+' founding, '+merged+' by contributors', desk:open+' open of '+states.length+' tickets'};
+}
+export const countText = line => line.built+': '+line.parts+(line.desk ? ' · '+line.desk : '');
+// Slots offered for claiming: with the desk read, only tickets the board lists and has not merged.
+export function offeredSlots(slots, builtIds, board) {
+  const built = new Set(builtIds);
+  return slots.filter(s => !built.has(s.item_id) && (!(board instanceof Map) || (board.has(s.item_id) && board.get(s.item_id) !== 'merged')));
+}
+export async function readBoardWithRetry(tries = 4, wait = ms => new Promise(r => setTimeout(r, ms))) {
+  for (let attempt = 0; attempt < tries; attempt++) {
+    try { return readBoard(await get(desk+'board&project=evolution-island')); }
+    catch { if (attempt < tries-1) await wait(2000 * 2 ** attempt); }
+  }
+  return null;
 }
 
 async function get(url,signal) {

@@ -1,4 +1,5 @@
 import { attachStation } from './station-view.js';
+import { countLine, offeredSlots, readBoardWithRetry } from './station.js';
 import { makeRun, surface, endpoints } from './physics.js';
 const $ = (s) => document.querySelector(s);
 const esc = (s) =>
@@ -15,7 +16,7 @@ const meters = (mm) => (mm / 1000).toFixed(2) + ' m';
 const desk = 'https://loopfunder.com/help-build/evolution-island';
 const colors = ['#497670', '#b3713d', '#6c8951', '#927048', '#6b7296'];
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-let historyIds=null, station, catalog,
+let historyIds=null, station, catalog, board=null,
   pieces,
   active,
   racers = [],
@@ -40,14 +41,19 @@ async function init() {
           ({ showcase: 0, standard: 1, starter: 2 })[a.spec.tier] -
             { showcase: 0, standard: 1, starter: 2 }[b.spec.tier] || a.genome.id.localeCompare(b.genome.id),
       );
-    $('#population').textContent = pieces.length;
     $('#habitats').textContent = Object.keys(catalog.courses).length;
-    $('#vacancies').textContent = catalog.slots.length;
+    drawCount();
+    heroPick();
 
     const order = [...new Set(pieces.map((p) => p.genome.course))];
     pieces.sort((a, b) => order.indexOf(a.genome.course) - order.indexOf(b.genome.course));
   }
   useIndex(catalog);
+  readBoardWithRetry().then((items) => {
+    board = items;
+    drawCount();
+    slots();
+  });
   for (const course of Object.keys(catalog.courses)) $('#filter').add(new Option(pretty(course), course));
   $('#hab-race').onclick = () => {
     active = pieces.find((p) => p.genome.course === $('#filter').value);
@@ -71,6 +77,13 @@ async function init() {
     frame(ids){historyIds=ids ? new Set(ids) : null;cards();},
   });
 }
+function drawCount() {
+  const line = countLine(pieces, board);
+  $('#count-built').textContent = line.built;
+  $('#count-parts').textContent = ': ' + line.parts + (line.desk ? ' · ' : '');
+  $('#count-desk').textContent = line.desk;
+  $('#count-desk').hidden = !line.desk;
+}
 function cards() {
   const selection = $('#filter').value,
     shown = pieces.filter((p) => (!selection || p.genome.course === selection) && (!historyIds || historyIds.has(p.genome.id)));
@@ -88,7 +101,7 @@ function cards() {
     : 'No specimens recorded here yet. Explore the open course slots below.';
 }
 function slots() {
-  const matches = catalog.slots
+  const matches = offeredSlots(catalog.slots, pieces.map((p) => p.genome.id), board)
     .filter((i) => i.detail.tier === $('#difficulty').value)
     .sort((a, b) => a.item_id.localeCompare(b.item_id));
   $('#openings').innerHTML = matches.length
@@ -243,7 +256,7 @@ function context(canvas, height) {
   ctx.clearRect(0, 0, width, height);
   return { ctx, width };
 }
-function drawLane(ctx, w, h, off, p, snap, idx) {
+function drawLane(ctx, w, h, off, p, snap, idx, hero = false) {
   const tint = colors[idx % colors.length],
     course = { ...catalog.courses[p.genome.course], ceiling: p.spec.ceiling };
   const mid = snap.body.reduce((sum, b) => sum + (b[0] + b[2]) / 2, 0) / snap.body.length;
@@ -323,7 +336,7 @@ function drawLane(ctx, w, h, off, p, snap, idx) {
       }
     }
   };
-  if (reduce.matches) {
+  if (reduce.matches && !hero) {
     for (const [back, alpha] of [
       [30, 0.12],
       [15, 0.23],
@@ -331,7 +344,7 @@ function drawLane(ctx, w, h, off, p, snap, idx) {
       if (frame >= back) body(frames[idx][Math.min(frames[idx].length - 1, frame - back)].body, alpha);
   }
   body(snap.body, 1);
-  if ($('#bones').checked) {
+  if (!hero && $('#bones').checked) {
     ctx.lineCap = 'round';
     ctx.lineWidth = 1.6;
     ctx.strokeStyle = '#f9f7cb';
@@ -426,7 +439,66 @@ document.addEventListener('keydown', (e) => {
 reduce.addEventListener('change', () => {
   if (dialog.open && reduce.matches) seek(frame);
 });
-init().catch((e) => {
+// The hero shows real built specimens: each lane replays a published genome through the same physics
+// and renderer as the observation room. Contributors' specimens lead, then the furthest travellers.
+const heroCanvas = $('#hero-stage');
+let heroLanes = [], heroKey = '', heroTick = 0, heroRaf = 0, heroVisible = true, heroLast = 0;
+function heroPick() {
+  const lead = pieces
+    .slice()
+    .sort((a, b) => (a.author === 'Loopfunder') - (b.author === 'Loopfunder') || b.stats.distance - a.stats.distance)
+    .slice(0, innerWidth < 720 ? 2 : 3);
+  const key = lead.map((p) => p.genome.id + ':' + p.stats.distance).join('|');
+  if (key === heroKey) return;
+  heroKey = key;
+  heroLanes = lead.map((p) => ({ p, snaps: sequence(p) }));
+  heroTick = reduce.matches ? Math.round(Math.max(...heroLanes.map((l) => l.snaps.length)) * 0.6) : 0;
+  $('#hero-key').textContent = lead.map((p) => p.genome.title + ' · ' + p.author).join('  /  ');
+  heroDraw();
+}
+function heroDraw() {
+  if (!heroLanes.length) return;
+  const lane = innerWidth < 720 ? 118 : 132;
+  const { ctx, width } = context(heroCanvas, lane * heroLanes.length);
+  heroLanes.forEach(({ p, snaps }, i) => drawLane(ctx, width, lane, i * lane, p, snaps[Math.min(heroTick % (snaps.length + 90), snaps.length - 1)], i, true));
+}
+function heroLoop(now) {
+  heroRaf = 0;
+  if (!heroVisible || document.hidden || reduce.matches || dialog.open) return;
+  if (now - heroLast > 30) {
+    heroTick += Math.min(4, Math.max(1, Math.round((now - heroLast) / 16.7)));
+    heroLast = now;
+    heroDraw();
+  }
+  heroRaf = requestAnimationFrame(heroLoop);
+}
+function heroStart() {
+  if (!heroRaf && heroLanes.length && !reduce.matches) {
+    heroLast = performance.now();
+    heroRaf = requestAnimationFrame(heroLoop);
+  }
+}
+new IntersectionObserver((entries) => {
+  heroVisible = entries.some((e) => e.isIntersecting);
+  if (heroVisible) heroStart();
+}).observe(heroCanvas);
+document.addEventListener('visibilitychange', heroStart);
+dialog.addEventListener('close', heroStart);
+reduce.addEventListener('change', () => { heroDraw(); heroStart(); });
+let heroWidth = innerWidth;
+window.addEventListener('resize', () => {
+  if (!pieces) return;
+  if ((heroWidth < 720) !== (innerWidth < 720)) heroKey = '';
+  heroWidth = innerWidth;
+  heroPick();
+  heroDraw();
+});
+init()
+  .then(() => {
+    heroPick();
+    heroStart();
+  })
+  .catch((e) => {
   $('#status').textContent = 'The catalogue could not be loaded. Refresh to try again.';
   console.error(e);
 });
