@@ -1,0 +1,61 @@
+{
+  "id": "e024",
+  "course": "flat-beach",
+  "title": "Beach Scribe",
+  "description": "At tick 420, the body reaches 6319 mm from spawn. At the finish it reaches 18520 mm.",
+  "body": {
+    "root": {
+      "x": -153,
+      "y": 116,
+      "angle_mrad": 1111,
+      "length": 252,
+      "radius": 8,
+      "density": 50
+    },
+    "limbs": [
+      {
+        "parent": 0,
+        "attach": 0,
+        "length": 117,
+        "radius": 13,
+        "density": 50,
+        "rest_angle_mrad": -1552,
+        "min_angle_mrad": -3120,
+        "max_angle_mrad": -398,
+        "max_torque": 750
+      },
+      {
+        "parent": 0,
+        "attach": 1000,
+        "length": 259,
+        "radius": 8,
+        "density": 60,
+        "rest_angle_mrad": -1630,
+        "min_angle_mrad": -3120,
+        "max_angle_mrad": -327,
+        "max_torque": 2095
+      }
+    ]
+  },
+  "controller": {
+    "base_freq_mhz": 3659,
+    "joints": [
+      {
+        "offset_mrad": -729,
+        "amp_mrad": 1089,
+        "phase_mrad": 2198,
+        "harm2_amp_mrad": 578,
+        "harm2_phase_mrad": 3729,
+        "ground_gain": -43
+      },
+      {
+        "offset_mrad": -1858,
+        "amp_mrad": 1009,
+        "phase_mrad": 3810,
+        "harm2_amp_mrad": 264,
+        "harm2_phase_mrad": 4914,
+        "ground_gain": -242
+      }
+    ]
+  }
+}
