@@ -1,0 +1,80 @@
+{
+  "id": "e015",
+  "course": "rolling-dunes",
+  "title": "Dune Threader",
+  "description": "At tick 482, the body reaches 5404 mm from spawn. At the finish it reaches 14688 mm.",
+  "body": {
+    "root": {
+      "x": -215,
+      "y": 178,
+      "angle_mrad": 816,
+      "length": 260,
+      "radius": 9,
+      "density": 103
+    },
+    "limbs": [
+      {
+        "parent": 0,
+        "attach": 112,
+        "length": 134,
+        "radius": 16,
+        "density": 70,
+        "rest_angle_mrad": -2550,
+        "min_angle_mrad": -3120,
+        "max_angle_mrad": -318,
+        "max_torque": 4522
+      },
+      {
+        "parent": 0,
+        "attach": 653,
+        "length": 232,
+        "radius": 8,
+        "density": 63,
+        "rest_angle_mrad": -2550,
+        "min_angle_mrad": -3120,
+        "max_angle_mrad": -363,
+        "max_torque": 3481
+      },
+      {
+        "parent": 0,
+        "attach": 843,
+        "length": 235,
+        "radius": 13,
+        "density": 58,
+        "rest_angle_mrad": -2234,
+        "min_angle_mrad": -3120,
+        "max_angle_mrad": -496,
+        "max_torque": 3412
+      }
+    ]
+  },
+  "controller": {
+    "base_freq_mhz": 3296,
+    "joints": [
+      {
+        "offset_mrad": -2417,
+        "amp_mrad": 590,
+        "phase_mrad": -2457,
+        "harm2_amp_mrad": 151,
+        "harm2_phase_mrad": -5658,
+        "ground_gain": -13
+      },
+      {
+        "offset_mrad": -1890,
+        "amp_mrad": 705,
+        "phase_mrad": 102,
+        "harm2_amp_mrad": 395,
+        "harm2_phase_mrad": 742,
+        "ground_gain": 197
+      },
+      {
+        "offset_mrad": -1873,
+        "amp_mrad": 834,
+        "phase_mrad": -3173,
+        "harm2_amp_mrad": 281,
+        "harm2_phase_mrad": -6283,
+        "ground_gain": -308
+      }
+    ]
+  }
+}
